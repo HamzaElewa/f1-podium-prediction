@@ -1,0 +1,1 @@
+{"text": "Ferrari won 15 races in 2004.  \nScope note: Figures come from the Grand Prix results stored in the knowledge graph (seasons 1950\u20112024).", "latency_s": 0.203, "input_tokens": 579, "output_tokens": 72, "model": "openai/gpt-oss-20b"}

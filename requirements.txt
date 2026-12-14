@@ -1,11 +1,14 @@
-numpy
-pandas
-scipy
-matplotlib
-seaborn
-scikit-learn
-statsmodels
-tensorflow
-shap
-lime
-jupyter
+# Python 3.12+ (developed on 3.13; numpy 2.5 and the saved model need 3.12 or newer). Versions tested for Milestone 3.
+streamlit==1.68.0
+neo4j==6.4.1
+pandas==3.1.0
+numpy==2.5.4
+scikit-learn==1.9.1     # must match the version that saved artifacts/podium_model.joblib
+joblib==1.6.0
+shap==0.54.1
+lime==0.2.0.1
+matplotlib==3.11.2
+fastembed==0.9.1        # ONNX sentence embeddings for the neural intent classifier (no torch)
+groq==1.7.0
+python-dotenv==1.2.4
+certifi                 # imported by kg/Create_kg.py

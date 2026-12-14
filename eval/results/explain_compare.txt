@@ -1,0 +1,15 @@
+Per model:
+                    causal_rate            numbers_faithful            probability_ok            top3_coverage           
+                    e1 (before) e2 (after)      e1 (before) e2 (after)    e1 (before) e2 (after)   e1 (before) e2 (after)
+model                                                                                                                    
+allam-2-7b                0.500      0.000            0.333      0.667          0.833        1.0         0.722      0.611
+openai/gpt-oss-120b       0.000      0.333            0.833      1.000          1.000        1.0         0.944      1.000
+openai/gpt-oss-20b        0.167      0.000            0.833      1.000          1.000        1.0         1.000      1.000
+qwen/qwen3.8-27b          0.000      0.167            0.667      1.000          1.000        1.0         0.889      0.889
+
+Mean over models:
+                  e1 (before)  e2 (after)
+numbers_faithful        0.666       0.917
+top3_coverage           0.889       0.875
+probability_ok          0.958       1.000
+causal_rate             0.167       0.125

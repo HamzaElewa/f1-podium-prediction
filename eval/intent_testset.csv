@@ -1,0 +1,68 @@
+id,question,intent
+i01,What's Charles Leclerc's points tally for the 2019 season?,driver_performance
+i02,Count the victories Sebastian Vettel took during 2013,driver_performance
+i03,Give me Fernando Alonso's podium count with Renault,driver_performance
+i04,What was Daniel Ricciardo's average result at Baku?,driver_performance
+i05,Did Max Verstappen score more than 400 points in 2023?,driver_performance
+i06,What's Ferrari's win count for 2004?,constructor_performance
+i07,How many DNFs did McLaren suffer in 2015?,constructor_performance
+i08,Show Mercedes' points haul across 2014 to 2020,constructor_performance
+i09,How dependable were Haas cars in 2019?,constructor_performance
+i10,What success did Brawn have in 2009?,constructor_performance
+i11,"Between Lewis Hamilton and Fernando Alonso in 2007, who came out on top?",head_to_head
+i12,Did Sainz outscore Leclerc in 2021?,head_to_head
+i13,Rosberg or Hamilton: who finished in front more in 2016?,head_to_head
+i14,Pit Gasly against Tsunoda as teammates,head_to_head
+i15,"Webber and Vettel at Red Bull, who did better?",head_to_head
+i16,Which driver took the chequered flag first at the 2010 Abu Dhabi Grand Prix?,race_result
+i17,Give me the top three finishers of the 2021 Mexican GP,race_result
+i18,In what position did Norris end the 2024 Miami Grand Prix?,race_result
+i19,Who was the victor of the 1988 Monaco Grand Prix?,race_result
+i20,Which team won the 2022 Japanese Grand Prix?,race_result
+i21,Which country is the Circuit Gilles Villeneuve in?,circuit_info
+i22,How many times has Monaco been on the calendar?,circuit_info
+i23,Most successful driver at the Hungaroring?,circuit_info
+i24,Give me some facts about Interlagos,circuit_info
+i25,Which drivers won at Zandvoort recently?,circuit_info
+i26,Who started from pole at the 2019 Monaco Grand Prix?,qualifying
+i27,How often did Charles Leclerc qualify on pole in 2022?,qualifying
+i28,What was the qualifying result of the 2023 Bahrain Grand Prix?,qualifying
+i29,Which driver had the most pole positions in 2015?,qualifying
+i30,How did Hamilton qualify at Silverstone in 2020?,qualifying
+i31,Who climbed through the field the most at the 2021 Hungarian Grand Prix?,grid_gains
+i32,How many positions did Perez lose at the 2022 Monaco Grand Prix?,grid_gains
+i33,Which driver made up the most places in 2019?,grid_gains
+i34,Average positions gained by Hulkenberg per race,grid_gains
+i35,Biggest recovery drive at the 2016 Brazilian Grand Prix,grid_gains
+i36,Who had the quickest stop in the 2021 Dutch Grand Prix?,pit_stops
+i37,How many times did Verstappen pit at the 2022 Hungarian Grand Prix?,pit_stops
+i38,What was the shortest pit stop of 2020?,pit_stops
+i39,Average pit stop duration for Bottas in 2019,pit_stops
+i40,List the pit stops at the 2023 Monaco Grand Prix,pit_stops
+i41,Who was world champion in 1994?,season_standings
+i42,Which constructor topped the table in 2010?,season_standings
+i43,Show the top 10 drivers in the 2017 championship,season_standings
+i44,How many rounds were there in the 2023 season?,season_standings
+i45,Points leader at the end of 1976?,season_standings
+i46,Which drivers had new teams in 2022 compared to 2021?,team_changes
+i47,What teams has Nico Hulkenberg been with?,team_changes
+i48,Who moved constructors between 2018 and 2019?,team_changes
+i49,Which outfits did Kimi Raikkonen race for?,team_changes
+i50,Name the teams Sebastian Vettel drove for,team_changes
+i51,How old is Fernando Alonso?,driver_profile
+i52,Where is Kimi Raikkonen from?,driver_profile
+i53,What number does Lewis Hamilton race with?,driver_profile
+i54,Which race was Max Verstappen's first?,driver_profile
+i55,Give me a short bio of Michael Schumacher,driver_profile
+i56,Will Hamilton get a top-three finish at the 2024 British Grand Prix?,predict_podium
+i57,Estimate the podium chances for Sainz at Monza 2024,predict_podium
+i58,How likely is Russell to reach the podium at the 2024 Austrian Grand Prix from 4th on the grid?,predict_podium
+i59,Predict whether Piastri finishes top 3 at Baku 2024,predict_podium
+i60,Give me the model's podium odds for Norris at Zandvoort 2024,predict_podium
+i61,What's the best pizza place near Monza?,out_of_scope
+i62,How do I change a flat tyre on my car?,out_of_scope
+i63,Who is the president of France?,out_of_scope
+i64,How much does a Ferrari road car cost?,out_of_scope
+i65,Which F1 driver has the most Instagram followers?,out_of_scope
+i66,Translate good morning into Italian,out_of_scope
+i67,What engine mode did Mercedes run in qualifying in 2020?,out_of_scope

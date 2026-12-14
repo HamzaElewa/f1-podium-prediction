@@ -1,0 +1,93 @@
+{
+  "n_questions": 67,
+  "per_intent": {
+    "out_of_scope": 7,
+    "driver_performance": 5,
+    "constructor_performance": 5,
+    "head_to_head": 5,
+    "race_result": 5,
+    "circuit_info": 5,
+    "qualifying": 5,
+    "grid_gains": 5,
+    "pit_stops": 5,
+    "season_standings": 5,
+    "team_changes": 5,
+    "driver_profile": 5,
+    "predict_podium": 5
+  },
+  "embedding_thresholds": {
+    "min_score": 0.73,
+    "margin": 0.016
+  },
+  "methods": {
+    "rules": {
+      "accuracy": 0.836,
+      "macro_f1": 0.876,
+      "no_decision": 7,
+      "accuracy_when_decided": 0.933,
+      "oos_recall": 0.857,
+      "false_refusals": 0,
+      "per_intent_accuracy": {
+        "circuit_info": 1.0,
+        "constructor_performance": 1.0,
+        "driver_performance": 1.0,
+        "driver_profile": 0.8,
+        "grid_gains": 0.6,
+        "head_to_head": 1.0,
+        "out_of_scope": 0.857,
+        "pit_stops": 0.8,
+        "predict_podium": 0.6,
+        "qualifying": 1.0,
+        "race_result": 0.6,
+        "season_standings": 1.0,
+        "team_changes": 0.6
+      }
+    },
+    "embedding": {
+      "accuracy": 0.761,
+      "macro_f1": 0.814,
+      "no_decision": 10,
+      "accuracy_when_decided": 0.895,
+      "oos_recall": 0.429,
+      "false_refusals": 0,
+      "per_intent_accuracy": {
+        "circuit_info": 0.8,
+        "constructor_performance": 1.0,
+        "driver_performance": 0.8,
+        "driver_profile": 0.8,
+        "grid_gains": 0.8,
+        "head_to_head": 0.4,
+        "out_of_scope": 0.429,
+        "pit_stops": 1.0,
+        "predict_podium": 1.0,
+        "qualifying": 0.6,
+        "race_result": 0.8,
+        "season_standings": 0.6,
+        "team_changes": 1.0
+      }
+    },
+    "hybrid": {
+      "accuracy": 0.896,
+      "macro_f1": 0.908,
+      "no_decision": 2,
+      "accuracy_when_decided": 0.923,
+      "oos_recall": 0.857,
+      "false_refusals": 0,
+      "per_intent_accuracy": {
+        "circuit_info": 1.0,
+        "constructor_performance": 1.0,
+        "driver_performance": 1.0,
+        "driver_profile": 0.8,
+        "grid_gains": 0.8,
+        "head_to_head": 1.0,
+        "out_of_scope": 0.857,
+        "pit_stops": 1.0,
+        "predict_podium": 0.6,
+        "qualifying": 1.0,
+        "race_result": 0.8,
+        "season_standings": 1.0,
+        "team_changes": 0.8
+      }
+    }
+  }
+}

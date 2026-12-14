@@ -1,0 +1,14 @@
+true,driver_performance,constructor_performance,head_to_head,race_result,circuit_info,qualifying,grid_gains,pit_stops,season_standings,team_changes,driver_profile,predict_podium,out_of_scope,(no decision)
+driver_performance,5,0,0,0,0,0,0,0,0,0,0,0,0,0
+constructor_performance,0,5,0,0,0,0,0,0,0,0,0,0,0,0
+head_to_head,0,0,5,0,0,0,0,0,0,0,0,0,0,0
+race_result,0,0,0,3,0,0,0,0,0,0,0,0,0,2
+circuit_info,0,0,0,0,5,0,0,0,0,0,0,0,0,0
+qualifying,0,0,0,0,0,5,0,0,0,0,0,0,0,0
+grid_gains,0,0,0,0,0,0,3,0,0,0,0,0,0,2
+pit_stops,0,0,0,0,0,0,0,4,0,0,0,0,0,1
+season_standings,0,0,0,0,0,0,0,0,5,0,0,0,0,0
+team_changes,1,0,0,0,0,0,0,0,0,3,0,0,0,1
+driver_profile,1,0,0,0,0,0,0,0,0,0,4,0,0,0
+predict_podium,0,0,0,2,0,0,0,0,0,0,0,3,0,0
+out_of_scope,0,0,0,0,0,0,0,0,0,0,0,0,6,1

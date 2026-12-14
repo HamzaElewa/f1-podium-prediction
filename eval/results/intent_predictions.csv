@@ -1,0 +1,68 @@
+id,question,intent,rules,embedding,hybrid,emb_best,emb_score,emb_margin,emb_decision
+i01,What's Charles Leclerc's points tally for the 2019 season?,driver_performance,driver_performance,driver_performance,driver_performance,driver_performance,0.901,0.087,nearest intent
+i02,Count the victories Sebastian Vettel took during 2013,driver_performance,driver_performance,driver_performance,driver_performance,driver_performance,0.859,0.021,nearest intent
+i03,Give me Fernando Alonso's podium count with Renault,driver_performance,driver_performance,predict_podium,driver_performance,predict_podium,0.845,0.028,nearest intent
+i04,What was Daniel Ricciardo's average result at Baku?,driver_performance,driver_performance,driver_performance,driver_performance,driver_performance,0.879,0.075,nearest intent
+i05,Did Max Verstappen score more than 400 points in 2023?,driver_performance,driver_performance,driver_performance,driver_performance,driver_performance,0.925,0.126,nearest intent
+i06,What's Ferrari's win count for 2004?,constructor_performance,constructor_performance,constructor_performance,constructor_performance,constructor_performance,0.889,0.097,nearest intent
+i07,How many DNFs did McLaren suffer in 2015?,constructor_performance,constructor_performance,constructor_performance,constructor_performance,constructor_performance,0.827,0.11,nearest intent
+i08,Show Mercedes' points haul across 2014 to 2020,constructor_performance,constructor_performance,constructor_performance,constructor_performance,constructor_performance,0.847,0.069,nearest intent
+i09,How dependable were Haas cars in 2019?,constructor_performance,constructor_performance,constructor_performance,constructor_performance,constructor_performance,0.873,0.106,nearest intent
+i10,What success did Brawn have in 2009?,constructor_performance,constructor_performance,constructor_performance,constructor_performance,constructor_performance,0.916,0.168,nearest intent
+i11,"Between Lewis Hamilton and Fernando Alonso in 2007, who came out on top?",head_to_head,head_to_head,(no decision),head_to_head,driver_performance,0.871,0.004,below minimum score or margin
+i12,Did Sainz outscore Leclerc in 2021?,head_to_head,head_to_head,driver_performance,head_to_head,driver_performance,0.906,0.05,nearest intent
+i13,Rosberg or Hamilton: who finished in front more in 2016?,head_to_head,head_to_head,(no decision),head_to_head,head_to_head,0.873,0.016,below minimum score or margin
+i14,Pit Gasly against Tsunoda as teammates,head_to_head,head_to_head,head_to_head,head_to_head,head_to_head,0.839,0.068,nearest intent
+i15,"Webber and Vettel at Red Bull, who did better?",head_to_head,head_to_head,head_to_head,head_to_head,head_to_head,0.935,0.08,nearest intent
+i16,Which driver took the chequered flag first at the 2010 Abu Dhabi Grand Prix?,race_result,(no decision),(no decision),(no decision),race_result,0.774,0.013,below minimum score or margin
+i17,Give me the top three finishers of the 2021 Mexican GP,race_result,race_result,race_result,race_result,race_result,0.861,0.087,nearest intent
+i18,In what position did Norris end the 2024 Miami Grand Prix?,race_result,(no decision),race_result,race_result,race_result,0.885,0.028,nearest intent
+i19,Who was the victor of the 1988 Monaco Grand Prix?,race_result,race_result,race_result,race_result,race_result,0.925,0.123,nearest intent
+i20,Which team won the 2022 Japanese Grand Prix?,race_result,race_result,race_result,race_result,race_result,0.902,0.081,nearest intent
+i21,Which country is the Circuit Gilles Villeneuve in?,circuit_info,circuit_info,circuit_info,circuit_info,circuit_info,0.932,0.24,nearest intent
+i22,How many times has Monaco been on the calendar?,circuit_info,circuit_info,circuit_info,circuit_info,circuit_info,0.753,0.036,nearest intent
+i23,Most successful driver at the Hungaroring?,circuit_info,circuit_info,(no decision),circuit_info,driver_performance,0.843,0.014,below minimum score or margin
+i24,Give me some facts about Interlagos,circuit_info,circuit_info,circuit_info,circuit_info,circuit_info,0.915,0.157,nearest intent
+i25,Which drivers won at Zandvoort recently?,circuit_info,circuit_info,circuit_info,circuit_info,circuit_info,0.876,0.029,nearest intent
+i26,Who started from pole at the 2019 Monaco Grand Prix?,qualifying,qualifying,qualifying,qualifying,qualifying,0.857,0.024,nearest intent
+i27,How often did Charles Leclerc qualify on pole in 2022?,qualifying,qualifying,qualifying,qualifying,qualifying,0.874,0.043,nearest intent
+i28,What was the qualifying result of the 2023 Bahrain Grand Prix?,qualifying,qualifying,race_result,qualifying,race_result,0.885,0.023,nearest intent
+i29,Which driver had the most pole positions in 2015?,qualifying,qualifying,qualifying,qualifying,qualifying,0.813,0.04,nearest intent
+i30,How did Hamilton qualify at Silverstone in 2020?,qualifying,qualifying,(no decision),qualifying,predict_podium,0.859,0.004,below minimum score or margin
+i31,Who climbed through the field the most at the 2021 Hungarian Grand Prix?,grid_gains,(no decision),(no decision),(no decision),race_result,0.798,0.014,below minimum score or margin
+i32,How many positions did Perez lose at the 2022 Monaco Grand Prix?,grid_gains,(no decision),grid_gains,grid_gains,grid_gains,0.873,0.02,nearest intent
+i33,Which driver made up the most places in 2019?,grid_gains,grid_gains,grid_gains,grid_gains,grid_gains,0.857,0.043,nearest intent
+i34,Average positions gained by Hulkenberg per race,grid_gains,grid_gains,grid_gains,grid_gains,grid_gains,0.88,0.039,nearest intent
+i35,Biggest recovery drive at the 2016 Brazilian Grand Prix,grid_gains,grid_gains,grid_gains,grid_gains,grid_gains,0.817,0.071,nearest intent
+i36,Who had the quickest stop in the 2021 Dutch Grand Prix?,pit_stops,pit_stops,pit_stops,pit_stops,pit_stops,0.834,0.032,nearest intent
+i37,How many times did Verstappen pit at the 2022 Hungarian Grand Prix?,pit_stops,(no decision),pit_stops,pit_stops,pit_stops,0.882,0.043,nearest intent
+i38,What was the shortest pit stop of 2020?,pit_stops,pit_stops,pit_stops,pit_stops,pit_stops,0.844,0.155,nearest intent
+i39,Average pit stop duration for Bottas in 2019,pit_stops,pit_stops,pit_stops,pit_stops,pit_stops,0.91,0.096,nearest intent
+i40,List the pit stops at the 2023 Monaco Grand Prix,pit_stops,pit_stops,pit_stops,pit_stops,pit_stops,0.831,0.031,nearest intent
+i41,Who was world champion in 1994?,season_standings,season_standings,season_standings,season_standings,season_standings,0.82,0.033,nearest intent
+i42,Which constructor topped the table in 2010?,season_standings,season_standings,(no decision),season_standings,season_standings,0.743,0.008,below minimum score or margin
+i43,Show the top 10 drivers in the 2017 championship,season_standings,season_standings,season_standings,season_standings,season_standings,0.827,0.02,nearest intent
+i44,How many rounds were there in the 2023 season?,season_standings,season_standings,season_standings,season_standings,season_standings,0.761,0.026,nearest intent
+i45,Points leader at the end of 1976?,season_standings,season_standings,(no decision),season_standings,constructor_performance,0.766,0.002,below minimum score or margin
+i46,Which drivers had new teams in 2022 compared to 2021?,team_changes,team_changes,team_changes,team_changes,team_changes,0.937,0.107,nearest intent
+i47,What teams has Nico Hulkenberg been with?,team_changes,(no decision),team_changes,team_changes,team_changes,0.89,0.064,nearest intent
+i48,Who moved constructors between 2018 and 2019?,team_changes,team_changes,team_changes,team_changes,team_changes,0.76,0.02,nearest intent
+i49,Which outfits did Kimi Raikkonen race for?,team_changes,driver_performance,team_changes,driver_performance,team_changes,0.771,0.049,nearest intent
+i50,Name the teams Sebastian Vettel drove for,team_changes,team_changes,team_changes,team_changes,team_changes,0.891,0.065,nearest intent
+i51,How old is Fernando Alonso?,driver_profile,driver_profile,driver_profile,driver_profile,driver_profile,0.835,0.035,nearest intent
+i52,Where is Kimi Raikkonen from?,driver_profile,driver_profile,driver_profile,driver_profile,driver_profile,0.906,0.097,nearest intent
+i53,What number does Lewis Hamilton race with?,driver_profile,driver_profile,driver_profile,driver_profile,driver_profile,0.864,0.066,nearest intent
+i54,Which race was Max Verstappen's first?,driver_profile,driver_performance,team_changes,driver_performance,team_changes,0.819,0.034,nearest intent
+i55,Give me a short bio of Michael Schumacher,driver_profile,driver_profile,driver_profile,driver_profile,driver_profile,0.875,0.113,nearest intent
+i56,Will Hamilton get a top-three finish at the 2024 British Grand Prix?,predict_podium,race_result,predict_podium,race_result,predict_podium,0.868,0.033,nearest intent
+i57,Estimate the podium chances for Sainz at Monza 2024,predict_podium,predict_podium,predict_podium,predict_podium,predict_podium,0.933,0.106,nearest intent
+i58,How likely is Russell to reach the podium at the 2024 Austrian Grand Prix from 4th on the grid?,predict_podium,race_result,predict_podium,race_result,predict_podium,0.913,0.13,nearest intent
+i59,Predict whether Piastri finishes top 3 at Baku 2024,predict_podium,predict_podium,predict_podium,predict_podium,predict_podium,0.858,0.039,nearest intent
+i60,Give me the model's podium odds for Norris at Zandvoort 2024,predict_podium,predict_podium,predict_podium,predict_podium,predict_podium,0.914,0.107,nearest intent
+i61,What's the best pizza place near Monza?,out_of_scope,(no decision),circuit_info,circuit_info,circuit_info,0.742,0.134,nearest intent
+i62,How do I change a flat tyre on my car?,out_of_scope,out_of_scope,out_of_scope,out_of_scope,out_of_scope,0.61,0.031,domain check: no F1 entity or F1 word
+i63,Who is the president of France?,out_of_scope,out_of_scope,out_of_scope,out_of_scope,race_result,0.563,0.049,domain check: no F1 entity or F1 word
+i64,How much does a Ferrari road car cost?,out_of_scope,out_of_scope,(no decision),out_of_scope,constructor_performance,0.684,0.019,below minimum score or margin
+i65,Which F1 driver has the most Instagram followers?,out_of_scope,out_of_scope,(no decision),out_of_scope,driver_performance,0.666,0.041,below minimum score or margin
+i66,Translate good morning into Italian,out_of_scope,out_of_scope,out_of_scope,out_of_scope,out_of_scope,0.598,0.064,domain check: no F1 entity or F1 word
+i67,What engine mode did Mercedes run in qualifying in 2020?,out_of_scope,out_of_scope,qualifying,out_of_scope,qualifying,0.811,0.019,nearest intent

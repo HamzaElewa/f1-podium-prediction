@@ -1,0 +1,15 @@
+{
+  "n_items": 36,
+  "type_accuracy": 0.806,
+  "intent_accuracy": 0.75,
+  "entities_accuracy": 0.778,
+  "template_accuracy": 0.778,
+  "retrieval_accuracy": 0.778,
+  "oos_refusal_rate": 0.0,
+  "false_refusals": 0,
+  "end_to_end_retrieval_accuracy": 0.75,
+  "errors_by_stage": {
+    "type": 7,
+    "intent": 2
+  }
+}

@@ -1,0 +1,1 @@
+{"text": "Michael Schumacher entered 308 races, scored 1566.0 points, won 91 times, and finished on the podium 155 times.  \nScope note: Figures come from the Grand Prix results stored in the knowledge graph (seasons 1950\u20112024).", "latency_s": 0.305, "input_tokens": 553, "output_tokens": 86, "model": "openai/gpt-oss-20b"}

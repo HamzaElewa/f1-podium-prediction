@@ -1,5 +1,28 @@
-data/
-outputs/
-.ipynb_checkpoints/
+# secrets: never commit
+config.txt
+.env
+*.key
+
+# local tools, caches, logs
+tools/
+# .cache holds the ~70 MB embedding model (ignored) and the LLM response cache + gazetteer (committed,
+# so the reported evaluation runs can be reproduced without an API key)
+.cache/*
+!.cache/llm/
+!.cache/gazetteer.json
+# runtime logs are ignored; a short sample is committed so the logged fields can be seen without running the app
+logs/*
+!logs/sample_turns.jsonl
+!logs/sample_predictions.jsonl
+# virtual environment
+.venv/
 __pycache__/
-.DS_Store
+*.pyc
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+
+# earlier milestone archives / course material kept locally
+milestone 2 ACL.zip
+milestone 2 ACL/
+Project pdf.pdf
+milestone3_colab.zip

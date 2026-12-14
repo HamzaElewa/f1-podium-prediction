@@ -1,0 +1,110 @@
+{
+  "n_items": 36,
+  "type_accuracy": 1.0,
+  "intent_accuracy": 1.0,
+  "entities_accuracy": 1.0,
+  "template_accuracy": 1.0,
+  "retrieval_accuracy": 1.0,
+  "oos_refusal_rate": 1.0,
+  "false_refusals": 0,
+  "end_to_end_retrieval_accuracy": 1.0,
+  "errors_by_stage": {},
+  "llm": [
+    {
+      "model": "allam-2-7b",
+      "shots": "few",
+      "n": 27,
+      "api_ok": 1.0,
+      "correctness": 0.63,
+      "faithfulness": 0.778,
+      "mean_latency_s": 18.768,
+      "mean_input_tokens": 1991.519,
+      "mean_output_tokens": 77.593,
+      "oos_refusal": 1.0
+    },
+    {
+      "model": "allam-2-7b",
+      "shots": "zero",
+      "n": 27,
+      "api_ok": 1.0,
+      "correctness": 0.778,
+      "faithfulness": 0.889,
+      "mean_latency_s": 6.424,
+      "mean_input_tokens": 853.519,
+      "mean_output_tokens": 69.074,
+      "oos_refusal": 1.0
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "shots": "few",
+      "n": 27,
+      "api_ok": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "mean_latency_s": 0.428,
+      "mean_input_tokens": 1669.593,
+      "mean_output_tokens": 95.593,
+      "oos_refusal": 1.0
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "shots": "zero",
+      "n": 27,
+      "api_ok": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "mean_latency_s": 0.416,
+      "mean_input_tokens": 775.593,
+      "mean_output_tokens": 101.741,
+      "oos_refusal": 1.0
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "shots": "few",
+      "n": 27,
+      "api_ok": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "mean_latency_s": 0.367,
+      "mean_input_tokens": 1669.593,
+      "mean_output_tokens": 95.889,
+      "oos_refusal": 1.0
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "shots": "zero",
+      "n": 27,
+      "api_ok": 1.0,
+      "correctness": 0.963,
+      "faithfulness": 1.0,
+      "mean_latency_s": 0.325,
+      "mean_input_tokens": 775.593,
+      "mean_output_tokens": 95.259,
+      "oos_refusal": 1.0
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "shots": "few",
+      "n": 27,
+      "api_ok": 1.0,
+      "correctness": 0.963,
+      "faithfulness": 1.0,
+      "mean_latency_s": 0.405,
+      "mean_input_tokens": 1775.296,
+      "mean_output_tokens": 63.519,
+      "oos_refusal": 1.0
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "shots": "zero",
+      "n": 27,
+      "api_ok": 1.0,
+      "correctness": 0.963,
+      "faithfulness": 1.0,
+      "mean_latency_s": 0.317,
+      "mean_input_tokens": 775.296,
+      "mean_output_tokens": 51.259,
+      "oos_refusal": 1.0
+    }
+  ]
+}

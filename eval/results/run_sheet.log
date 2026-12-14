@@ -1,0 +1,1257 @@
+python.exe : Background dataset has 6825 samples but max_samples=100. Subsampling to 100 samples for SHAP value computation. To use all samples, set 
+max_samples=6825 when initializing the masker.
+At C:\Users\hamza\OneDrive\Pictures\Milestone3_full\Milestone 3\run_all_evals.ps1:25 char:5
++     & python -X utf8 @($s.args) *> $logPath
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Background data...ing the masker.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+QUALITATIVE RATING SHEET - 48 questions x 4 models = 192 rows
+Rate fluency 1-5 (1 = hard to read, 5 = natural and concise) and causal 0/1 (1 = correlation stated as a cause).
+
+====================================================================================================
+[driver_performance] How many podiums did Leclerc get in 2022?
+  -- openai/gpt-oss-120b
+     CharlesΓÇ»Leclerc recorded **11 podiums** in 2022 (the data covers Grand Prix results from
+     1950ΓÇæ2024, counting any race entry regardless of retirement).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Charles Leclerc secured 11 podiums in 2022, according to the Grand Prix results in our
+     database. These figures cover the 2022 season and count only positions 1-3 in the main race,
+     excluding sprint-race points.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 1]
+  -- openai/gpt-oss-20b
+     Charles Leclerc finished on the podium 11 times in 2022.   Scope note: Figures come from the
+     Grand Prix results stored in the knowledge graph (seasons 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the context of the knowledge graph data, Charles Leclerc, with the ID 844, achieved 11
+     podiums in the 2022 Formula 1 season while racing for the Ferrari team.   Charles Leclerc's
+     performance in the 2022 season includes 22 race entries, 9 starts from pole position, an
+     average finish position of 5.5, and a best finish of 1. He scored a total of 291 points in that
+     season.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[driver_performance] How many wins did Hamilton have at Silverstone before 2020?
+  -- openai/gpt-oss-120b
+     LewisΓÇ»Hamilton recorded **6 wins** at Silverstone up to the end of the 2019 season. (Figures
+     cover Grand Prix results from 1950ΓÇæ2024, with wins defined as finishing positionΓÇ»1.)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Lewis Hamilton recorded 6 wins at Silverstone Circuit between his first season in 2007 and
+     2019. These figures are based on Grand Prix results stored in the knowledge graph, which
+     excludes sprint-race points and historical dropped-score rules.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Lewis Hamilton had 6 wins at Silverstone before 2020.   Scope note: Figures come from the Grand
+     Prix results stored in the knowledge graph (seasons 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the Grand Prix results from 2007 to 2019, Lewis Hamilton had 6 wins at the Silverstone
+     Circuit before 2020.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[driver_performance] What was Daniel Ricciardo's average result at Baku?
+  -- openai/gpt-oss-120b
+     DanielΓÇ»RicciardoΓÇÖs average finish at the Baku City Circuit isΓÇ»10.71ΓÇ»(averaged over his 7
+     entries). This figure comes from Grand Prix results in the knowledge graph covering
+     seasonsΓÇ»1950ΓÇæ2024.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 1]
+  -- qwen/qwen3.8-27b
+     Daniel Ricciardo's average finish position at the Baku City Circuit was 10.71, based on his
+     seven race entries from 2016 to 2024. These figures cover Grand Prix results only, excluding
+     sprint-race points and historical dropped-score rules.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     DanielΓÇ»RicciardoΓÇÖs average finish at Baku was **10.71**.   Scope note: Figures come from the
+     Grand Prix results stored in the knowledge graph (seasonsΓÇ»1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     Daniel Ricciardo's average result at Baku, based on the knowledge graph data, is calculated
+     from his performances at the Baku City Circuit from 2016 to 2024. In this period, he has 7 race
+     entries, scored 37 points, achieved 1 win, 1 podium, and finished in the top 10 5 times. His
+     best finish at Baku was 1st place, and he started from pole position 0 times.   Daniel
+     Ricciardo's average finish position at Baku is 10.71, and he has competed for teams like RB F1
+     Team, McLaren, Renault, and Red Bull during his time at Baku.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[driver_performance] How many points did Sebastian Vettel score with Ferrari?
+  -- openai/gpt-oss-120b
+     SebastianΓÇ»Vettel scoredΓÇ»1400.0ΓÇ»points with Ferrari (data covers Grand Prix results from
+     1950ΓÇæ2024, excluding sprintΓÇærace points and droppedΓÇæscore adjustments).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Sebastian Vettel scored 1400.0 points with Ferrari between 2015 and 2020. These figures cover
+     Grand Prix results only, excluding sprint-race points and historical dropped-score rules.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     SebastianΓÇ»Vettel scored **1400.0** points with Ferrari.   Scope note: Figures come from the
+     Grand Prix results stored in the knowledge graph (seasonsΓÇ»1950ΓÇæ2024). Points are the points
+     recorded for each Grand Prix only: sprintΓÇærace points are not in the graph and historical
+     droppedΓÇæscore rules are not applied, so totals can differ from official championship tables.
+     Entries count every race the driver/car was entered in the results, including retirements. A
+     win is finishing positionΓÇ»1, a podium is positionsΓÇ»1ΓÇæ3.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     Sebastian Vettel scored a total of 1400 points while driving for Ferrari. This includes his
+     points from 119 race entries, with 14 wins, 55 podiums, and an average finish position of 6.1.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[constructor_performance] How reliable was Williams between 2014 and 2021?
+  -- openai/gpt-oss-120b
+     WilliamsΓÇÖ finishΓÇ»rate between 2014 and 2021 wasΓÇ»0.831, with a mechanicalΓÇæretirement rate
+     ofΓÇ»0.072. (Figures cover Grand Prix results from the knowledge graph for seasonsΓÇ»1950ΓÇæ2024,
+     excluding sprintΓÇærace points and droppedΓÇæscore rules.)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Williams recorded a finish rate of 0.831 with 23 mechanical retirements across 160 races from
+     2014 to 2021. These figures are based on Grand Prix results in the knowledge graph, excluding
+     sprint-race points and historical dropped-score rules.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 1]
+  -- openai/gpt-oss-20b
+     Williams finished 83.1ΓÇ»% of the races they entered between 2014 and 2021, indicating a fairly
+     reliable performance.   Scope note: Figures come from the Grand Prix results stored in the
+     knowledge graph (seasons 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the specified seasons (2014-2021), the Williams team had the following performance:  -
+     Constructor performance: 829 points, 16 podiums, 266 classified finishes, and a finish rate of
+     0.831. - Mechanical retirements: 23  Williams achieved a finish rate of 0.831, indicating a
+     reliable performance during that time frame. However, they had 23 mechanical retirements, which
+     shows some areas for improvement in terms of reliability.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[constructor_performance] How many wins did redbull get in 2023?
+  -- openai/gpt-oss-120b
+     RedΓÇ»Bull recorded **21 wins** in the 2023 season (figures cover Grand Prix results stored in
+     the knowledge graph for seasons 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Red Bull secured 21 wins in the 2023 season, according to the Grand Prix results in our
+     database. These figures cover the 22 races from that year, excluding sprint-race points and
+     historical dropped-score rules.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 1]
+  -- openai/gpt-oss-20b
+     RedΓÇ»Bull had **21** wins in 2023.   Scope note: Figures come from the Grand Prix results stored
+     in the knowledge graph (seasonsΓÇ»1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2023 Formula 1 season, the Red Bull team achieved 21 wins.   The Red Bull team,
+     consisting of drivers Max Verstappen and Sergio P├⌐rez, had a strong season, finishing 21 races
+     in first place. This data comes directly from the knowledge graph, which covers Grand Prix
+     results from 1950 to 2024. Please note that the points system and historical rules are not
+     taken into account, and entries count every race the driver/car participated in, including
+     retirements.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[constructor_performance] What's Ferrari's win count for 2004?
+  -- openai/gpt-oss-120b
+     Ferrari recorded **15 wins** in the 2004 season. (Figures cover Grand Prix results from
+     1950ΓÇæ2024, with wins defined as finishing positionΓÇ»1.)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Ferrari recorded 15 wins in the 2004 season, according to the Grand Prix results stored in the
+     knowledge graph.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Ferrari won 15 races in 2004.   Scope note: Figures come from the Grand Prix results stored in
+     the knowledge graph (seasons 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2004 season, Ferrari, represented by drivers Rubens Barrichello and Michael Schumacher,
+     achieved a total of 15 wins from 18 races, with 29 podiums and 34 classified finishes out of 36
+     car entries.   Knowledge Graph data: - Ferrari's win count for 2004: 15 - Ferrari's total
+     points for 2004: 262
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[constructor_performance] How dependable were Haas cars in 2019?
+  -- openai/gpt-oss-120b
+     In 2019 Haas cars finished 32 of 42 entries, giving a finishΓÇ»rate ofΓÇ»0.762, and suffered four
+     mechanical retirements (a mechanical retirementΓÇ»rate ofΓÇ»0.095).ΓÇ»These figures cover Grand Prix
+     results stored in the knowledge graph for seasons 1950ΓÇæ2024.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Haas F1 Team recorded a finish rate of 0.762 across 42 car entries in 2019, with 4 mechanical
+     retirements resulting in a mechanical retirement rate of 0.095. These figures are based on
+     Grand Prix results from the 1950-2024 knowledge graph, excluding sprint-race points and
+     historical dropped-score rules.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Haas cars finished 76.2ΓÇ»% of the 42 entries in 2019, with mechanical retirements in 9.5ΓÇ»% of
+     races.   Scope note: Figures come from the Grand Prix results stored in the knowledge graph
+     (seasons 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2019 Formula 1 season, the Haas F1 Team's cars demonstrated a reliability score of
+     0.762, which means they finished 76.2% of the races they entered. They experienced 4 mechanical
+     retirements throughout the season, resulting in a mechanical retirement rate of 0.095. The
+     team's drivers, Kevin Magnussen and Romain Grosjean, competed in a total of 42 car entries.
+     Kevin Magnussen and Romain Grosjean, representing the Haas F1 Team, competed in 21 races during
+     the 2019 season, securing 28 points for the team.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[head_to_head] Compare Norris and Ricciardo as teammates at McLaren
+  -- openai/gpt-oss-120b
+     Norris finished ahead of Ricciardo inΓÇ»32ΓÇ»of theΓÇ»44ΓÇ»McLaren races they shared (2021ΓÇæ2022), while
+     Ricciardo was ahead inΓÇ»12. Norris scoredΓÇ»276.0ΓÇ»points andΓÇ»5ΓÇ»podiums, compared with
+     RicciardoΓÇÖsΓÇ»148.0ΓÇ»points andΓÇ»1ΓÇ»podium. (Figures cover Grand Prix results from 1950ΓÇæ2024,
+     excluding sprintΓÇærace points and droppedΓÇæscore adjustments.)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     During their 44 races as teammates at McLaren from 2021 to 2022, Lando Norris finished ahead of
+     Daniel Ricciardo in 32 races compared to Ricciardo's 12. Norris also accumulated 276.0 points
+     and 5 podiums, while Ricciardo recorded 148.0 points and 1 podium, based on Grand Prix results
+     where sprint points are excluded.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     During their two seasons together at McLaren (2021ΓÇæ2022), Lando Norris finished ahead of Daniel
+     Ricciardo in 32 of the 44 races they shared, while Ricciardo was ahead 12 times. Norris
+     accumulated 276.0 points and 5 podiums, compared to RicciardoΓÇÖs 148.0 points and 1 podium.
+     Scope note: Figures come from the Grand Prix results stored in the knowledge graph (seasons
+     1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the context of Lando Norris and Daniel Ricciardo as teammates at McLaren from 2021 to 2022,
+     here is the comparison:  - In the shared races of 44, Norris finished ahead of Ricciardo 32
+     times, while Ricciardo finished ahead of Norris 12 times. - Norris and Ricciardo together
+     scored 276 points and 148 points, respectively. - Norris achieved 5 podiums, while Ricciardo
+     had 1 podium.  Please note that these figures only consider their performances during their
+     time as teammates at McLaren and do not include points from dropped races or historical
+     championship tables.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[head_to_head] Did Sainz outscore Leclerc in 2021?
+  -- openai/gpt-oss-120b
+     Yes, CarlosΓÇ»Sainz scored more points than CharlesΓÇ»Leclerc in 2021 (163.5ΓÇ»vsΓÇ»159.0).ΓÇ»These
+     figures cover only the Grand Prix points recorded in the knowledge graph (sprintΓÇærace points
+     and droppedΓÇæscore rules are excluded).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Yes, Carlos Sainz outscored Charles Leclerc in 2021 with 163.5 points to Leclerc's 159.0, based
+     on Grand Prix results where sprint-race points are excluded.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Yes, Sainz scored 163.5 points while Leclerc scored 159.0 in the 22 races they shared in 2021,
+     so Sainz outscored Leclerc.   Scope note: Figures come from the Grand Prix results stored in
+     the knowledge graph (seasons 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the head-to-head comparison of Carlos Sainz (driver_a) and Charles Leclerc (driver_b) in the
+     2021 season, considering all shared races, we have the following:  - driver_a finished ahead: 8
+     - driver_b finished ahead: 14 - driver_a points: 163.5 - driver_b points: 159.0 - driver_a
+     podiums: 4 - driver_b podiums: 1  Sainz finished ahead of Leclerc in 8 races, while Leclerc
+     finished ahead of Sainz in 14 races. Sainz scored 163.5 points, while Leclerc scored 159.0
+     points. Sainz achieved 4 podiums, while Leclerc had 1 podium.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[head_to_head] Rosberg or Hamilton: who finished in front more in 2016?
+  -- openai/gpt-oss-120b
+     Hamilton finished ahead of Rosberg more often in 2016, with Hamilton ahead inΓÇ»11ΓÇ»races versus
+     RosbergΓÇÖsΓÇ»10. (Figures cover all shared Grand Prix results from the knowledge graph,
+     1950ΓÇæ2024.)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     In the 21 shared races of 2016, Lewis Hamilton finished ahead of Nico Rosberg 11 times, while
+     Rosberg finished ahead 10 times. These figures are based on Grand Prix results where both
+     drivers had a recorded finish.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     In 2016, Lewis Hamilton finished ahead of NicoΓÇ»Rosberg in 11 races, while Rosberg finished
+     ahead in 10. The figures cover all Grand Prix results recorded in the knowledge graph for that
+     season.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the context of the 2016 Formula 1 season, considering the races where Nico Rosberg (id 3)
+     and Lewis Hamilton (id 1) competed together, it appears that:  - Nico Rosberg finished ahead of
+     Lewis Hamilton in 10 races. - Lewis Hamilton finished ahead of Nico Rosberg in 11 races.
+     Therefore, Lewis Hamilton finished in front more often than Nico Rosberg in their shared races
+     during the 2016 season.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[head_to_head] Webber and Vettel at Red Bull, who did better?
+  -- openai/gpt-oss-120b
+     SebastianΓÇ»Vettel finished ahead of MarkΓÇ»Webber in more of their RedΓÇ»Bull meetings (67 versus
+     27). This headΓÇætoΓÇæhead data covers the 94 races they entered together for RedΓÇ»Bull between 2009
+     and 2013.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Sebastian Vettel clearly outperformed Mark Webber during their time as teammates at Red Bull
+     from 2009 to 2013, finishing ahead in 67 of their 94 shared races compared to Webber's 27.
+     Vettel also accumulated 1410.0 points and 61 podiums, surpassing Webber's 947.5 points and 40
+     podiums, though these figures exclude sprint-race points and historical dropped-score rules.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Mark Webber finished ahead in 27 of the 94 races where both were teammates at RedΓÇ»Bull, while
+     SebastianΓÇ»Vettel finished ahead in 67. Vettel also scored 1410.0 points to WebberΓÇÖs 947.5 and
+     earned 61 podiums versus WebberΓÇÖs 40. Scope note: Figures come from the Grand Prix results
+     stored in the knowledge graph (seasons 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the head-to-head comparison of Mark Webber (driver_a) and Sebastian Vettel (driver_b) during
+     their time as teammates at Red Bull (constructor) from 2009 to 2013, the results show that:  -
+     Webber finished ahead of Vettel in 27 races - Vettel finished ahead of Webber in 67 races -
+     Webber scored 947.5 points - Vettel scored 1410.0 points  Based on these results, Sebastian
+     Vettel outperformed Mark Webber during their time together at Red Bull.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[race_result] Who won the 2019 German Grand Prix?
+  -- openai/gpt-oss-120b
+     The winner of the 2019 German Grand Prix was MaxΓÇ»Verstappen. (Figures come from the Grand Prix
+     results stored in the knowledge graph covering seasons 1950ΓÇæ2024.)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Max Verstappen won the 2019 German Grand Prix at the Hockenheimring, finishing in position 1
+     for Red Bull. This result is based on Grand Prix data from the 1950-2024 seasons, where a win
+     is defined as finishing position 1.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     MaxΓÇ»Verstappen won the 2019 German Grand Prix.   Scope note: Figures come from the Grand Prix
+     results stored in the knowledge graph (seasons 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2019 German Grand Prix, which was held on July 28, 2019 at the Hockenheimring, Max
+     Verstappen from the Red Bull team secured the first position, followed by Sebastian Vettel from
+     the Ferrari team in second place, and Daniil Kvyat from the Toro Rosso team in third place. Max
+     Verstappen's team, Red Bull, earned 26 points, Sebastian Vettel's team, Ferrari, earned 18
+     points, and Daniil Kvyat's team, Toro Rosso, earned 15 points.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[race_result] Who was the victor of the 1988 Monaco Grand Prix?
+  -- openai/gpt-oss-120b
+     Alain Prost won the 1988 Monaco Grand Prix, finishingΓÇ»1stΓÇ»(see the 1988 Monaco Grand Prix
+     result). This figure comes from the Grand Prix results stored in the knowledge graph covering
+     seasonsΓÇ»1950ΓÇæ2024.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Alain Prost was the victor of the 1988 Monaco Grand Prix, finishing in position 1 for McLaren.
+     This result is based on Grand Prix data from the 1950-2024 seasons.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Alain Prost won the 1988 Monaco Grand Prix. The data covers Grand Prix results from 1950ΓÇæ2024,
+     with points recorded per race only.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 1988 Monaco Grand Prix, the victor was Alain Prost from the McLaren team. He secured 9
+     points, starting from the 2nd position on the grid.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[race_result] In what position did Norris end the 2024 Miami Grand Prix?
+  -- openai/gpt-oss-120b
+     LandoΓÇ»Norris finishedΓÇ»1st at the 2024 Miami Grand Prix (the data covers Grand Prix results from
+     1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Lando Norris finished in 1st place at the 2024 Miami Grand Prix, according to the Grand Prix
+     results stored in the knowledge graph for seasons 1950-2024.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Lando Norris finished in **1**st place at the 2024 Miami Grand Prix.   Scope note: Figures come
+     from the Grand Prix results stored in the knowledge graph (seasons 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2024 Miami Grand Prix, Lando Norris secured the 1st position, finishing 1st at the Miami
+     International Autodrome on May 5th, 2024. He was driving for the McLaren team and started from
+     position 5. Norris earned 25 points for this race.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[race_result] Which team won the 2022 Japanese Grand Prix?
+  -- openai/gpt-oss-120b
+     RedΓÇ»Bull was the winning constructor at the 2022 Japanese Grand Prix (finish_positionΓÇ»1). This
+     reflects the Grand Prix results stored in the knowledge graph covering seasonsΓÇ»1950ΓÇæ2024.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Red Bull won the 2022 Japanese Grand Prix, with Max Verstappen finishing in position 1 at the
+     Suzuka Circuit. This result is based on Grand Prix data from the 1950-2024 seasons, where a win
+     is defined as finishing position 1.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Red Bull won the 2022 Japanese Grand Prix.   Scope note: Figures come from the Grand Prix
+     results stored in the knowledge graph (seasons 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2022 Japanese Grand Prix, the Red Bull team secured the first three positions. Max
+     Verstappen finished first, Sergio P├⌐rez finished second, and Charles Leclerc finished third.
+     These results indicate a podium for the Red Bull team.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[circuit_info] Tell me about Suzuka
+  -- openai/gpt-oss-120b
+     Suzuka Circuit is in Suzuka, Japan, and has hosted 34 championship races from its first season
+     in 1987 through the latest season in 2024ΓÇ»ΓÇöΓÇ»the data covers Grand Prix results from 1950ΓÇæ2024.
+     Michael Schumacher is the most successful driver there with 6 wins, his last in 2004, while Max
+     Verstappen won the most recent Japanese Grand Prix in 2024.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Suzuka Circuit in Japan has hosted 34 championship races for the Japanese Grand Prix, spanning
+     from its first season in 1987 to the most recent in 2024. Michael Schumacher is the all-time
+     top winner with 6 victories, followed by Lewis Hamilton and Sebastian Vettel with 4 wins each,
+     while Max Verstappen claimed the title in the last three recorded seasons (2022, 2023, and
+     2024). These figures cover championship races in the graph from 1950 to 2024, excluding sprint-
+     race points and historical dropped-score rules.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Suzuka Circuit in Suzuka, Japan has hosted 34 championship races from 1987 to 2024, all under
+     the Japanese Grand Prix name. The most successful drivers there are Michael Schumacher with 6
+     wins (last in 2004), Lewis Hamilton and Sebastian Vettel with 4 each (last in 2018 and 2013),
+     and Max Verstappen with 3 wins (last in 2024). The most recent winners are Max Verstappen in
+     2024, 2023, and 2022, Valtteri Bottas in 2019, and Lewis Hamilton in 2018. Scope note: Races
+     held = championship races in the graph at this circuit (1950-2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     Welcome to Suzuka! The Suzuka Circuit, located in Suzuka, Japan, has hosted 34 Formula 1 races
+     since its debut in 1987. The Japanese Grand Prix has been held here every year since then,
+     except for 1991, 1993, and 2006. In terms of drivers, Max Verstappen has been particularly
+     successful at Suzuka, with 3 wins in the last 4 years (2024, 2023, and 2022). Sebastian Vettel
+     won in 2019, and Lewis Hamilton in 2018.  The top 5 drivers with the most wins at Suzuka are:
+     1. Max Verstappen - 3 wins 2. Sebastian Vettel - 2 wins 3. Lewis Hamilton - 1 win 4. Fernando
+     Alonso - 1 win 5. Kimi R├ñikk├╢nen - 1 win  The top 5 drivers with the most podiums at Suzuka
+     are: 1. Lewis Hamilton - 10 podiums 2. Sebastian Vettel - 9 podiums 3. Max Verstappen - 8
+     podiums 4. Fernando Alonso - 7 podiums 5. Kimi R├ñikk├╢nen - 7 podiums  The knowledge graph
+     doesn't include points, so I can't provide you with the total points scored at Suzuka by any
+     driver.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[circuit_info] Who has won the most races at Monza?
+  -- openai/gpt-oss-120b
+     Both LewisΓÇ»Hamilton and MichaelΓÇ»Schumacher have the most Monza victories, each withΓÇ»5 wins
+     (based on championship races from 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Lewis Hamilton and Michael Schumacher are tied for the most wins at Monza with 5 each,
+     according to championship race data from 1950 to 2024.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Both Lewis Hamilton and MichaelΓÇ»Schumacher have the most wins at Monza, each with 5 victories.
+     Scope note: Races held = championship races in the graph at this circuit (1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the context of Monza's championship races from 1950 to 2024, the driver with the most wins
+     is Lewis Hamilton, with 5 victories.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[circuit_info] Give me some facts about Interlagos
+  -- openai/gpt-oss-120b
+     Interlagos, officially the Aut├│dromo Jos├⌐ CarlosΓÇ»Pace in S├úoΓÇ»Paulo, Brazil, has hosted 41
+     championship races from its first season in 1973 through the 2024 season. Michael Schumacher
+     holds the most wins there with 4, his last in 2002, while MaxΓÇ»Verstappen, LewisΓÇ»Hamilton and
+     SebastianΓÇ»Vettel each have 3 wins, VerstappenΓÇÖs most recent in 2024. (Scope: championship races
+     in the graph from 1950ΓÇæ2024.)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     The Aut├│dromo Jos├⌐ Carlos Pace in S├úo Paulo, Brazil, has hosted 41 championship races from 1973
+     to 2024, known as both the Brazilian and S├úo Paulo Grand Prix. Michael Schumacher is the
+     circuit's top winner with 4 victories, followed by Max Verstappen, Lewis Hamilton, and
+     Sebastian Vettel with 3 wins each. Recent winners include Max Verstappen in 2024 and 2023, and
+     George Russell in 2022.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Interlagos, officially the Aut├│dromo Jos├⌐ Carlos Pace, sits in S├úoΓÇ»Paulo, Brazil, at
+     latitudeΓÇ»-23.704 and longitudeΓÇ»-46.7. It has hosted 41 championship races from 1973 to 2024,
+     all under the names ΓÇ£Brazilian Grand PrixΓÇ¥ and ΓÇ£S├úoΓÇ»Paulo Grand Prix.ΓÇ¥ The circuitΓÇÖs top
+     winners are MichaelΓÇ»Schumacher with 4 wins (last in 2002), MaxΓÇ»Verstappen with 3 wins (last in
+     2024), LewisΓÇ»Hamilton with 3 wins (last in 2021), SebastianΓÇ»Vettel with 3 wins (last in 2017),
+     and NicoΓÇ»Rosberg with 2 wins (last in 2015). Recent winners include MaxΓÇ»Verstappen in 2024 and
+     2023, GeorgeΓÇ»Russell in 2022, LewisΓÇ»Hamilton in 2021, and MaxΓÇ»Verstappen again in 2019. (Scope
+     note: Races held = championship races in the graph at this circuit (1950ΓÇæ2024).)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     Welcome to Interlagos, the home of the Brazilian Grand Prix! Interlagos, also known as
+     Aut├│dromo Jos├⌐ Carlos Pace, is a historic Formula 1 circuit located in S├úo Paulo, Brazil. In
+     the 65-year history of the Brazilian Grand Prix, the circuit has hosted 41 races. The Brazilian
+     Grand Prix has seen some of the greatest drivers compete, including Michael Schumacher, Lewis
+     Hamilton, and Max Verstappen.  The Brazilian Grand Prix has been held annually since 1972, and
+     the most recent race took place in 2024. The winner of the 2024 race was Max Verstappen,
+     securing his 3rd win at this circuit. Max also holds the record for most wins at Interlagos
+     with 3 wins, followed by Lewis Hamilton with 3 wins as well.  The Brazilian Grand Prix has seen
+     10 different winners in the last 10 races, with Max Verstappen winning in 2024, 2023, and 2019.
+     Sebastian Vettel has also won 3 times, including in 2019.  In terms of podium finishes, the
+     Brazilian Grand Prix has seen 10 different drivers on the podium in the last 10 races. The most
+     recent podium finisher is Max Verstappen from 2024, followed by Lewis Hamilton from 2023 and
+     2019.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[circuit_info] How many races has Melbourne hosted?
+  -- openai/gpt-oss-120b
+     MelbourneΓÇÖs AlbertΓÇ»Park Grand Prix Circuit has hosted **27** championship races (as recorded in
+     the graph for seasonsΓÇ»1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Albert Park Grand Prix Circuit in Melbourne has hosted 27 championship races, covering the
+     period from 1996 to 2024.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     The Albert Park Grand Prix Circuit has hosted 27 championship races.   Scope note: Races held =
+     championship races in the graph at this circuit (1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     The Albert Park Grand Prix Circuit, located in Melbourne, has hosted a total of 27 championship
+     races since its debut in 1996.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[qualifying] Who took pole at the 2021 Italian Grand Prix?
+  -- openai/gpt-oss-120b
+     ValtteriΓÇ»Bottas took pole at the 2021 Italian Grand Prix (qualifying_positionΓÇ»1). This figure
+     comes from qualifying data recorded from 1994 (complete from 2003).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Valtteri Bottas took pole at the 2021 Italian Grand Prix, setting a Q3 time of 1:19.555 for
+     Mercedes. This data covers qualifying sessions from 1994 onwards, with complete records
+     available from 2003.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Pole at the 2021 Italian Grand Prix was taken by ValtteriΓÇ»Bottas.   Scope note: Qualifying data
+     covers 1994ΓÇæ2024 (complete from 2003).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2021 Italian Grand Prix, Valtteri Bottas from Mercedes secured the pole position with a
+     Q3 time of 1:19.555.   Scope note: The qualifying sessions are recorded since 1994, and a Q3
+     appearance indicates a knock-out format introduced in 2006.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[qualifying] How many poles did Verstappen get in 2023?
+  -- openai/gpt-oss-120b
+     MaxΓÇ»Verstappen securedΓÇ»13ΓÇ»pole positions in the 2023 season (qualifying data covers 1994
+     onward, complete from 2003).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Max Verstappen secured 13 pole positions in 2023, according to the qualifying data for that
+     season.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Verstappen secured 13 pole positions in 2023.   Scope: data covers all qualifying sessions from
+     1994 (complete from 2003).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the context of the 2023 Formula 1 season, Max Verstappen secured 13 pole positions during
+     the qualifying sessions.   Knowledge Graph Data: - Pole positions: 13 - Q3 appearances: 19 -
+     Best qualifying position: 1  Scope note: Qualifying sessions are recorded from 1994 (complete
+     from 2003). Pole position = qualifying position 1; a Q3 appearance means a Q3 time was recorded
+     (knock-out format, 2006 onwards).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[qualifying] Which driver had the most pole positions in 2015?
+  -- openai/gpt-oss-120b
+     LewisΓÇ»Hamilton led 2015 with the most pole positions, tallying **11** poles (data covers
+     qualifying sessions from 1994, complete from 2003).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Lewis Hamilton led the 2015 season with 11 pole positions, driving for Mercedes. This was ahead
+     of his teammate Nico Rosberg, who secured 7, and Sebastian Vettel, who had 1 for Ferrari. These
+     figures cover qualifying sessions recorded from 1994, with complete data available from 2003
+     onwards.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Lewis Hamilton had the most pole positions in 2015, with 11. This figure covers all qualifying
+     sessions recorded from 1994 (complete from 2003).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the context of the 2015 Formula 1 season, the driver with the most pole positions is Lewis
+     Hamilton, having secured 11 pole positions while driving for the Mercedes team.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[qualifying] How did Hamilton qualify at the 2020 British Grand Prix?
+  -- openai/gpt-oss-120b
+     LewisΓÇ»Hamilton took pole, qualifyingΓÇ»positionΓÇ»1 at the 2020 British Grand Prix (qualifying data
+     covers 1994 onward, complete from 2003).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Lewis Hamilton secured pole position, finishing first in qualifying for the 2020 British Grand
+     Prix. He recorded a Q3 time of 1:24.303, with earlier session times of 1:25.900 in Q1 and
+     1:25.347 in Q2. These figures are based on qualifying data recorded from 1994, with complete
+     records available from 2003 onwards.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Lewis Hamilton secured pole position at the 2020 British Grand Prix, recording a fastest Q3
+     time of 1:24.303.   Scope: qualifying data from 1994 (complete from 2003).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     At the 2020 British Grand Prix, Lewis Hamilton qualified in pole position, which corresponds to
+     a qualifying position of 1. He was driving for the Mercedes team, and his times during the
+     qualifying sessions were as follows: Q1 - 1:25.900, Q2 - 1:25.347, and Q3 - 1:24.303.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[grid_gains] Who gained the most places at Monza 2021?
+  -- openai/gpt-oss-120b
+     ValtteriΓÇ»Bottas gained the most places at MonzaΓÇ»2021, moving upΓÇ»16ΓÇ»positions from his grid slot
+     to his finish. (Data covers the 2021 Italian Grand Prix gridΓÇætoΓÇæfinish gains, excluding
+     pitΓÇælane starters.)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Valtteri Bottas gained the most places at the 2021 Italian Grand Prix, moving up 16 spots from
+     grid position 19 to finish 3rd. These figures exclude pit-lane starters and are based on
+     classified finishing positions.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     ValtteriΓÇ»Bottas gained the most places at MonzaΓÇ»2021, moving from gridΓÇ»19 to finishΓÇ»3 for a
+     gain ofΓÇ»16 places.   Scope note: Places gained = grid slot minus finishing position (positive =
+     gained). PitΓÇælane starters (gridΓÇ»0) are left out. Finishing position includes retired cars at
+     their classified order.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2021 Italian Grand Prix, Valtteri Bottas from Mercedes gained the most places at Monza.
+     Starting from 19th position, he finished 9th, achieving a remarkable 16 places gained.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[grid_gains] How many positions did Perez lose at the 2022 Monaco Grand Prix?
+  -- openai/gpt-oss-120b
+     SergioΓÇ»P├⌐rez started 3rd and finished 1st, gainingΓÇ»2ΓÇ»places (so he didnΓÇÖt lose any positions).
+     This figure covers grid slots versus finishing order for the 2022 Monaco Grand Prix, excluding
+     pitΓÇælane starters.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Sergio P├⌐rez actually gained 2 places at the 2022 Monaco Grand Prix, moving from grid slot 3 to
+     finish in 1st. This figure is based on the difference between his starting grid position and
+     his final classified finishing position.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     SergioΓÇ»P├⌐rez gained 2 places, so he did not lose any positions at the 2022 Monaco Grand Prix.
+     Scope: Places gained = grid slot minus finishing position (positive = gained).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     At the 2022 Monaco Grand Prix, Sergio P├⌐rez (driverId 815) started from position 3 (grid 3) and
+     finished in position 1 (finish_position 1). According to the knowledge graph data, he gained 2
+     positions (places_gained 2).   Knowledge Graph Data: [grid_gains_race] {"season": 2022, "race":
+     "Monaco Grand Prix", "driver": "Sergio P├⌐rez", "constructor": "Red Bull", "grid": 3,
+     "finish_position": 1, "places_gained": 2, "status": "Finished"}  Scope note: Places gained =
+     grid slot minus finishing position (positive = gained). Pit-lane starters (grid 0) are left
+     out. Finishing position includes retired cars at their classified order.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[grid_gains] Which driver made up the most places in 2019?
+  -- openai/gpt-oss-120b
+     SebastianΓÇ»Vettel made up the most places in 2019, gainingΓÇ»18ΓÇ»positions at the German Grand Prix
+     (gridΓÇ»20ΓÇ»ΓåÆΓÇ»finishΓÇ»2). This figure covers gridΓÇætoΓÇæfinish gains for drivers who started on the
+     grid (pitΓÇælane starters excluded).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Sebastian Vettel made up the most places in 2019, gaining 18 spots at the German Grand Prix by
+     starting 20th and finishing 2nd. These figures exclude pit-lane starters and are based on
+     classified finishing positions.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     SebastianΓÇ»Vettel made the most places in 2019, gaining 18 places from 20th on the grid to
+     finish 2nd at the German Grand Prix.   Scope: Places gained = grid slot minus finishing
+     position (positive = gained).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2019 Formula 1 season, the driver who made up the most places is Sebastian Vettel, with
+     a total of 18 places gained at the 2019 German Grand Prix.   The knowledge graph data shows
+     that Vettel started from position 20 and finished in position 2, which results in 18 places
+     gained.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 1]
+====================================================================================================
+[grid_gains] Average positions gained by Hulkenberg per race
+  -- openai/gpt-oss-120b
+     NicoΓÇ»H├╝lkenbergΓÇÖs average gain was **-1.2** places per race (the data covers all counted races,
+     excluding pitΓÇælane starters).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Nico H├╝lkenberg averaged -1.2 places gained per race across 226 counted events, where pit-lane
+     starters are excluded from the calculation.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Nico H├╝lkenberg averaged **-1.2** places per race, with a total of **-271** places gained over
+     **226** races.   Scope note: Places gained = grid slot minus finishing position (positive =
+     gained). PitΓÇælane starters (grid 0) are left out. Finishing position includes retired cars at
+     their classified order.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the context of Formula 1 races from 1950 to 2024, Nico H├╝lkenberg, driver with ID 807, has
+     participated in 226 races. On average, he has gained -1.2 positions per race. The best single
+     race gain for H├╝lkenberg was 12 positions in the 2020 Eifel Grand Prix, while the worst single
+     race change was -17 positions in the 2016 Austrian Grand Prix. However, pit-lane starters (grid
+     0) are not included in these calculations.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[pit_stops] What was the fastest pit stop at the 2023 Qatar Grand Prix?
+  -- openai/gpt-oss-120b
+     The quickest pit stop at the 2023 Qatar Grand Prix wasΓÇ»27.489ΓÇ»seconds by OscarΓÇ»Piastri (stopΓÇ»3
+     on lapΓÇ»43). This figure comes from pitΓÇæstop data covering races from the 2011 season onward.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     The fastest pit stop at the 2023 Qatar Grand Prix was recorded by Oscar Piastri with a duration
+     of 27.489 seconds. These figures represent pit-lane entry-to-exit times for the 2023 season,
+     where data is available from 2011 onwards.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     The quickest pit stop at the 2023 Qatar Grand Prix was OscarΓÇ»PiastriΓÇÖs third stop, lasting
+     27.489ΓÇ»seconds.   Scope: PitΓÇæstop data covers 2011ΓÇæpresent and reflects pitΓÇælane times from
+     entry to exit.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     The fastest pit stop at the 2023 Qatar Grand Prix was performed by Yuki Tsunoda during lap 22,
+     with a duration of 27.596 seconds.   In the 2023 Qatar Grand Prix, a total of 54 pit stops were
+     made by 18 drivers. The average number of stops per driver was 3.0, and the driver with the
+     most stops was Lando Norris, who made 4 stops.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[pit_stops] How many pit stops did Hamilton make in 2021?
+  -- openai/gpt-oss-120b
+     LewisΓÇ»Hamilton madeΓÇ»47ΓÇ»pit stops overΓÇ»21ΓÇ»races in the 2021 season (data covers pitΓÇæstop records
+     from 2011 onward).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Lewis Hamilton made 47 pit stops in 2021, which is based on pit-lane entry-to-exit times for
+     the 2011 season onwards.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Lewis Hamilton made 47 pit stops in 2021. (PitΓÇæstop data exists from the 2011 season onwards.)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2021 season, Lewis Hamilton made 47 pit stops.   Lewis Hamilton, driver ID 1, had 21
+     races with stops during the 2021 season, which is the scope of these pit stop figures.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[pit_stops] Average pit stop duration for Bottas in 2019
+  -- openai/gpt-oss-120b
+     The knowledge graph doesnΓÇÖt provide an average pitΓÇæstop duration for ValtteriΓÇ»Bottas in
+     2019.ΓÇ»(PitΓÇæstop data covers races from the 2011 season onward.)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Valtteri Bottas had a median pit stop duration of 23.184 seconds across 34 stops in 21 races.
+     Please note that these figures represent pit-lane entry-to-exit times rather than stationary
+     durations.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     IΓÇÖm sorry, but the knowledge graph data does not show an average pitΓÇæstop duration for Bottas
+     in 2019. (PitΓÇæstop data exists from the 2011 season onwards.)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2019 Formula 1 season, Valtteri Bottas had an average pit stop duration of 23.184
+     seconds across his 34 pit stops.   Valtteri Bottas' pit stop data in 2019 includes: - Races
+     with stops: 21 - Pit stops: 34 - Average stops per race: 1.62 - Fastest stop: 20.006 seconds
+     (2019 Azerbaijan Grand Prix)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[pit_stops] Who had the quickest stop in the 2021 Dutch Grand Prix?
+  -- openai/gpt-oss-120b
+     SergioΓÇ»P├⌐rez recorded the quickest stop at ΓÇ£18.555ΓÇ¥ seconds. (PitΓÇæstop data covers races from
+     the 2011 season onward.)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Sergio P├⌐rez had the quickest stop in the 2021 Dutch Grand Prix with a duration of 18.555
+     seconds. These figures represent pit-lane entry-to-exit times for the 2021 season, where pit-
+     stop data is available from 2011 onwards.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     The quickest stop was SergioΓÇ»P├⌐rezΓÇÖs 18.555ΓÇæsecond stop.   Scope: PitΓÇæstop data exists from the
+     2011 season onwards.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2021 Dutch Grand Prix, Sergio P├⌐rez had the quickest stop with a duration of 18.555
+     seconds. This information is based on pit-stop data from the 2011 season onwards, and durations
+     represent pit-lane times, not stationary times.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[season_standings] Who won the 2008 championship?
+  -- openai/gpt-oss-120b
+     LewisΓÇ»Hamilton topped the 2008 driver standings withΓÇ»98.0ΓÇ»points. (Figures come from the Grand
+     Prix results stored in the knowledge graph for seasonsΓÇ»1950ΓÇæ2024, with points reflecting only
+     race results and no sprintΓÇærace or droppedΓÇæscore adjustments.)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Lewis Hamilton took the 2008 driver's title with 98.0 points, edging out Felipe Massa who
+     finished on 97.0 points. Ferrari claimed the constructors' championship with 172.0 points,
+     ahead of McLaren's 151.0 points. These figures are based on Grand Prix results from 1950-2024
+     and do not apply historical dropped-score rules.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Lewis Hamilton won the 2008 championship with 98.0 points, beating FelipeΓÇ»MassaΓÇÖs 97.0 points.
+     Scope note: Figures come from the Grand Prix results stored in the knowledge graph (seasons
+     1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2008 Formula 1 season, the driver who finished first in the championship is Lewis
+     Hamilton with 98 points. The team that secured the highest points in the constructor standings
+     is McLaren with 151 points.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[season_standings] Who was world champion in 1994?
+  -- openai/gpt-oss-120b
+     MichaelΓÇ»Schumacher was the driver champion in 1994 (he scoredΓÇ»92.0ΓÇ»points). This figure covers
+     Grand Prix results stored in the knowledge graph for seasonsΓÇ»1950ΓÇæ2024, using only raceΓÇæpoint
+     totals without sprint points or droppedΓÇæscore adjustments.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Based on the 1994 season data, Michael Schumacher was the world champion with 92.0 points,
+     narrowly edging out Damon Hill who finished with 91.0 points. These figures reflect Grand Prix
+     results only, excluding sprint-race points and historical dropped-score rules.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     MichaelΓÇ»Schumacher was the 1994 world champion, finishing the season with 92.0ΓÇ»points and 8
+     wins.   Scope note: Figures come from the Grand Prix results stored in the knowledge graph
+     (seasonsΓÇ»1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 1994 Formula 1 season, the World Champion is Michael Schumacher with 92 points, 8 wins,
+     and 10 podiums. The season summary shows 46 drivers with results, 16 races, and 14 constructor
+     teams.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[season_standings] Which constructor topped the table in 2010?
+  -- openai/gpt-oss-120b
+     Red Bull topped the constructor table in 2010 withΓÇ»498.0ΓÇ»points (the data covers Grand Prix
+     results from 1950ΓÇæ2024, excluding sprintΓÇærace points and droppedΓÇæscore adjustments).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Red Bull topped the 2010 constructor table with 498.0 points and 9 wins, according to Grand
+     Prix results from the 1950-2024 knowledge graph.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     RedΓÇ»Bull topped the 2010 constructor standings with 498.0ΓÇ»points.   Scope note: Figures come
+     from the Grand Prix results stored in the knowledge graph (seasons 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2010 Formula 1 season, the constructor that topped the table was Red Bull, accumulating
+     498 points. Their driver, Sebastian Vettel, secured 5 wins and 10 podiums throughout the
+     season.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[season_standings] How many rounds were there in the 2023 season?
+  -- openai/gpt-oss-120b
+     The 2023 season comprisedΓÇ»22ΓÇ»rounds, according to the Grand Prix results stored in the
+     knowledge graph (seasonsΓÇ»1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     The 2023 season featured 22 races, according to the Grand Prix results stored in the knowledge
+     graph.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     There were 22 rounds in the 2023 season.   Scope note: Figures come from the Grand Prix results
+     stored in the knowledge graph (seasons 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2023 Formula 1 season, there were 22 rounds held.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[team_changes] Which drivers changed teams between 2020 and 2021?
+  -- openai/gpt-oss-120b
+     CarlosΓÇ»Sainz moved from McLaren in 2020 to Ferrari in 2021; DanielΓÇ»Ricciardo went from Renault
+     in 2020 to McLaren in 2021; EstebanΓÇ»Ocon switched from Renault in 2020 to AlpineΓÇ»F1ΓÇ»Team in
+     2021; LanceΓÇ»Stroll changed from RacingΓÇ»Point in 2020 to AstonΓÇ»Martin in 2021; SebastianΓÇ»Vettel
+     moved from Ferrari in 2020 to AstonΓÇ»Martin in 2021; and SergioΓÇ»P├⌐rez transferred from
+     RacingΓÇ»Point in 2020 to RedΓÇ»Bull in 2021. (Figures cover drivers whose primary constructor
+     changed between the 2020 and 2021 seasons, counting renamed teams as separate constructors.)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     The data shows six drivers changed teams between the 2020 and 2021 seasons: Carlos Sainz moved
+     from McLaren to Ferrari, Daniel Ricciardo from Renault to McLaren, Esteban Ocon from Renault to
+     Alpine F1 Team, Lance Stroll from Racing Point to Aston Martin, Sebastian Vettel from Ferrari
+     to Aston Martin, and Sergio P├⌐rez from Racing Point to Red Bull. Note that a renamed team like
+     Racing Point to Aston Martin counts as a change in this dataset.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Drivers who switched constructors between 2020 and 2021 were CarlosΓÇ»Sainz (McLaren ΓåÆ Ferrari),
+     DanielΓÇ»Ricciardo (Renault ΓåÆ McLaren), EstebanΓÇ»Ocon (Renault ΓåÆ AlpineΓÇ»F1ΓÇ»Team), LanceΓÇ»Stroll
+     (RacingΓÇ»Point ΓåÆ AstonΓÇ»Martin), SebastianΓÇ»Vettel (Ferrari ΓåÆ AstonΓÇ»Martin) and SergioΓÇ»P├⌐rez
+     (RacingΓÇ»Point ΓåÆ RedΓÇ»Bull).   Scope note: A driver's team in a season is the constructor the
+     driver raced for most often that season. A renamed team (e.g. RacingΓÇ»Point ΓåÆ AstonΓÇ»Martin) is a
+     different constructor in the graph and therefore counts as a change.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2020-2021 seasons, the following drivers changed teams:  1. Carlos Sainz from McLaren to
+     Ferrari 2. Daniel Ricciardo from Renault to McLaren 3. Lance Stroll from Racing Point to Aston
+     Martin 4. Sebastian Vettel from Ferrari to Aston Martin 5. Sergio P├⌐rez from Racing Point to
+     Red Bull  These driver changes occurred due to renamed teams being considered different
+     constructors in the graph, such as Racing Point becoming Aston Martin.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 1]
+====================================================================================================
+[team_changes] Which teams did Alonso drive for?
+  -- openai/gpt-oss-120b
+     FernandoΓÇ»Alonso drove for Minardi, Renault, McLaren, Ferrari, AlpineΓÇ»F1ΓÇ»Team and AstonΓÇ»Martin
+     (as recorded for each season he raced most often). This covers his primary constructor each
+     season, treating renamed teams as separate constructors.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Fernando Alonso drove for Minardi, Renault, McLaren, Ferrari, Alpine F1 Team, and Aston Martin.
+     These figures reflect the constructor he raced for most often in each season from 2001 to 2024.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Fernando Alonso raced for Minardi, Renault, McLaren, Ferrari, AlpineΓÇ»F1ΓÇ»Team, and AstonΓÇ»Martin.
+     Scope: the list covers constructor stints from 2001 to 2024.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     Alonso, the renowned driver with ID 4, has had a remarkable career. He has driven for the
+     following teams:  1. Minardi (1 season, 17 entries) in the 2001 season. 2. McLaren (9 seasons,
+     95 entries) from 2007 to 2018. 3. Ferrari (4 seasons, 96 entries) from 2010 to 2014. 4. Alpine
+     F1 Team (2 seasons, 44 entries) in 2021 and 2022. 5. Aston Martin (2 seasons, 46 entries) in
+     2023 and 2024.  In total, Fernando Alonso has competed in 351 races across these teams.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[team_changes] Who moved constructors between 2018 and 2019?
+  -- openai/gpt-oss-120b
+     CarlosΓÇ»Sainz, CharlesΓÇ»Leclerc, DanielΓÇ»Ricciardo, KimiΓÇ»R├ñikk├╢nen, LanceΓÇ»Stroll, PierreΓÇ»Gasly and
+     SergioΓÇ»P├⌐rez all switched constructors between the 2018 and 2019 seasons (the data covers a
+     driverΓÇÖs primary constructor each season, treating renamed teams as separate constructors).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Between the 2018 and 2019 seasons, seven drivers changed constructors: Carlos Sainz moved from
+     Renault to McLaren, Charles Leclerc from Sauber to Ferrari, Daniel Ricciardo from Red Bull to
+     Renault, Kimi R├ñikk├╢nen from Ferrari to Alfa Romeo, Lance Stroll from Williams to Racing Point,
+     Pierre Gasly from Toro Rosso to Red Bull, and Sergio P├⌐rez from Force India to Racing Point.
+     These figures reflect the constructor each driver raced for most often in those specific
+     seasons, treating renamed teams as distinct entities.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     The drivers who switched constructors between 2018 and 2019 were CarlosΓÇ»Sainz, CharlesΓÇ»Leclerc,
+     DanielΓÇ»Ricciardo, KimiΓÇ»R├ñikk├╢nen, LanceΓÇ»Stroll, PierreΓÇ»Gasly and SergioΓÇ»P├⌐rez.   Scope note: A
+     driver's team in a season is the constructor the driver raced for most often that season. A
+     renamed team (e.g. Racing PointΓÇ»ΓåÆΓÇ»AstonΓÇ»Martin) is a different constructor in the graph and
+     therefore counts as a change.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2018-2019 seasons, the following drivers changed teams:  1. Carlos Sainz Jr. moved from
+     Ferrari to Alfa Romeo. 2. Lance Stroll switched from Williams to Racing Point. 3. Pierre Gasley
+     transitioned from Toro Rosso to Red Bull. 4. Sergio P├⌐rez changed from Force India to Racing
+     Point.  These driver changes represent constructor changes as well, as Racing Point became
+     Aston Martin in 2019.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[team_changes] Name the teams Sebastian Vettel drove for
+  -- openai/gpt-oss-120b
+     SebastianΓÇ»Vettel drove for BMWΓÇ»Sauber, ToroΓÇ»Rosso, RedΓÇ»Bull, Ferrari and AstonΓÇ»Martin (as
+     recorded in the seasonΓÇæbyΓÇæseason team data). This covers the constructors he raced for most
+     often in each season from 2007 to 2022.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Sebastian Vettel drove for BMW Sauber, Toro Rosso, Red Bull, Ferrari, and Aston Martin. These
+     figures cover the constructors he raced for most often in each season from 2007 to 2022.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     SebastianΓÇ»Vettel raced for BMWΓÇ»Sauber, ToroΓÇ»Rosso, RedΓÇ»Bull, Ferrari and AstonΓÇ»Martin.   Scope:
+     the data covers constructor teams per season.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     Sebastian Vettel drove for the following teams:  1. BMW Sauber (1 entry, 2007 season) 2. Toro
+     Rosso (25 entries, 2007 season) 3. Red Bull (113 entries, 2009-2014 seasons) 4. Ferrari (119
+     entries, 2015-2020 seasons) 5. Aston Martin (42 entries, 2021-2022 seasons)
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[driver_profile] When was Alonso born?
+  -- openai/gpt-oss-120b
+     FernandoΓÇ»Alonso was born onΓÇ»1981ΓÇæ07ΓÇæ29 (profile facts stored on the Driver node).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Fernando Alonso was born on 1981-07-29, according to the driver profile data in the knowledge
+     graph.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     FernandoΓÇ»Alonso was born on 1981ΓÇæ07ΓÇæ29.   Scope: profile facts stored on the Driver node;
+     first/last race from the results in the graph (1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 1]
+  -- allam-2-7b
+     Fernando Alonso, the Spanish driver with ID 4, was born on July 29th, 1981. His career spans
+     from 2001 to 2024, with a total of 404, 106, 95, 96, 44, and 46 entries in the respective teams
+     mentioned.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[driver_profile] Where is Kimi Raikkonen from?
+  -- openai/gpt-oss-120b
+     KimiΓÇ»R├ñikk├╢nen is Finnish (as recorded in the driver profile data covering races from
+     1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Kimi R├ñikk├╢nen is Finnish, according to his driver profile in the knowledge graph covering
+     seasons 1950-2024.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     KimiΓÇ»R├ñikk├╢nen is Finnish.   Scope: nationality data comes from the Driver node in the
+     1950ΓÇæ2024 results graph.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     Kimi Raikkonen, also known as Kimi R├ñikk├╢nen, is from Finland. He has competed in 352 races in
+     his career, starting his Formula 1 journey with Sauber in 2001 and most recently driving for
+     Alfa Romeo from 2019 to 2021.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[driver_profile] What number does Lewis Hamilton race with?
+  -- openai/gpt-oss-120b
+     Lewis Hamilton races with the permanent numberΓÇ»44ΓÇ»(according to the driver profile data
+     covering races from 1950ΓÇæ2024).
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Lewis Hamilton races with the permanent number 44, according to his driver profile in the
+     knowledge graph covering seasons 1950-2024.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     Lewis Hamilton races with number **44**.   Scope note: the figure comes from the driver profile
+     data in the 1950ΓÇæ2024 FormulaΓÇ»1 knowledge graph.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     Lewis Hamilton, the British driver with ID 1, races with the number 44. He first appeared in
+     the Grand Prix results in 2007 and has a total of 356 race entries.   In the scope of the
+     knowledge graph data from 1950 to 2024, Lewis Hamilton has achieved 104 wins and 250 podiums.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 1]
+====================================================================================================
+[driver_profile] Tell me about Nico Hulkenberg
+  -- openai/gpt-oss-120b
+     NicoΓÇ»H├╝lkenberg is a German driver (codeΓÇ»HUL, permanent numberΓÇ»27) born onΓÇ»1987ΓÇæ08ΓÇæ19; he has
+     madeΓÇ»230ΓÇ»race entries, debuting at theΓÇ»2010 Bahrain Grand Prix and most recently appearing in
+     theΓÇ»2024 Abu Dhabi Grand Prix. HeΓÇÖs raced for Williams (2010,ΓÇ»19ΓÇ»entries), Sauber
+     (2013,ΓÇ»19ΓÇ»entries), ForceΓÇ»India (2012ΓÇæ2016,ΓÇ»79ΓÇ»entries), Renault (2017ΓÇæ2019,ΓÇ»62ΓÇ»entries),
+     RacingΓÇ»Point (2020,ΓÇ»3ΓÇ»entries), AstonΓÇ»Martin (2022,ΓÇ»2ΓÇ»entries) and HaasΓÇ»F1ΓÇ»Team
+     (2023ΓÇæ2024,ΓÇ»46ΓÇ»entries).ΓÇ»These figures cover Grand Prix entries recorded in the graph for
+     seasonsΓÇ»1950ΓÇæ2024.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     Nico H├╝lkenberg is a German driver (code HUL, number 27) who has made 230 race entries in the
+     data, spanning from his debut at the 2010 Bahrain Grand Prix to the 2024 Abu Dhabi Grand Prix.
+     His career in the graph includes stints with Williams, Force India, Sauber, Renault, Racing
+     Point, Aston Martin, and Haas F1 Team. These figures cover Grand Prix results from 1950-2024,
+     excluding sprint-race points and applying no historical dropped-score rules.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     NicoΓÇ»H├╝lkenberg is a German driver (codeΓÇ»HUL, permanent numberΓÇ»27) born onΓÇ»1987ΓÇæ08ΓÇæ19. He has
+     enteredΓÇ»230ΓÇ»Grand Prix races, debuting at theΓÇ»2010ΓÇ»BahrainΓÇ»GrandΓÇ»Prix and most recently
+     competing in theΓÇ»2024ΓÇ»AbuΓÇ»DhabiΓÇ»GrandΓÇ»Prix. He has raced for Williams (2010,ΓÇ»19ΓÇ»entries),
+     ForceΓÇ»India (2012ΓÇæ2016,ΓÇ»79ΓÇ»entries), Sauber (2013,ΓÇ»19ΓÇ»entries), Renault
+     (2017ΓÇæ2019,ΓÇ»62ΓÇ»entries), RacingΓÇ»Point (2020,ΓÇ»3ΓÇ»entries), AstonΓÇ»Martin (2022,ΓÇ»2ΓÇ»entries) and
+     HaasΓÇ»F1ΓÇ»Team (2023ΓÇæ2024,ΓÇ»46ΓÇ»entries).   Scope note: Profile facts stored on the Driver node;
+     first/last race from the results in the graph (1950ΓÇæ2024). Figures come from the Grand Prix
+     results stored in the knowledge graph (seasons 1950ΓÇæ2024). Points are the points recorded for
+     each Grand Prix only: sprintΓÇærace points are not in the graph and historical droppedΓÇæscore
+     rules are not applied, so totals can differ from official championship tables. Entries count
+     every race the driver/car was entered in the results, including retirements. A win is finishing
+     positionΓÇ»1, a podium is positionsΓÇ»1ΓÇæ3.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 1]
+  -- allam-2-7b
+     Welcome to the world of Formula 1, where Nico H├╝lkenberg, also known as Nico Hulkenberg, has
+     been making a name for himself since his debut in 2010. Let me share some interesting facts
+     about this talented driver:  Nico Hulkenberg, born on August 19, 1987, has competed in a total
+     of 348 races. His first race was in the 2010 Bahrain Grand Prix, and his last race was in the
+     2024 Abu Dhabi Grand Prix.  Throughout his career, Nico has achieved 1 win, 12 podiums, and 10
+     fastest laps. He has scored a total of 408 points, which is a testament to his skill and
+     consistency on the track.   Nico has been part of the following teams: 1. Williams (19 races,
+     2010) 2. Force India (19 races, 2014-2018) 3. Renault (39 races, 2019-2020) 4. Racing Point (2
+     races, 2021) 5. Aston Martin (2 races, 2022-2023) 6. Haas F1 Team (46 races, 2024)  These teams
+     include: - Williams (1950-2024) - Force India (1950-2024) - Renault (195
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[predict_podium] Explain the prediction for Max Verstappen (Red Bull), 2023 Belgian Grand Prix
+  -- openai/gpt-oss-120b
+     The model estimates aΓÇ»73.5%ΓÇ»chance that Max Verstappen will finish on the podium at the Belgian
+     Grand Prix. It counts his frontΓÇærow qualifying (positionΓÇ»1)ΓÇ»+11.4ΓÇ»points and his sixthΓÇæplace
+     grid slotΓÇ»+12.2ΓÇ»points, plus his perfect podium rate in the last five racesΓÇ»+8.5ΓÇ»points and the
+     five grid slots he lost after qualifyingΓÇ»+6.9ΓÇ»points as factors that push the probability up.
+     It weighs against him a flawless recent average finishΓÇ»(0.000)ΓÇ»ΓÇæ1.4ΓÇ»points, being
+     justΓÇ»0.18%ΓÇ»slower than the fastest Q1 lapΓÇ»ΓÇæ1.0ΓÇ»points, and the teamΓÇÖs zero mechanicalΓÇæfailure
+     rateΓÇ»ΓÇæ0.6ΓÇ»points. All the positive contributions together addΓÇ»+60.9ΓÇ»points, while the negative
+     ones totalΓÇ»ΓÇæ3.0ΓÇ»points, moving the baseline average ofΓÇ»15.5%ΓÇ»up to the predictedΓÇ»73.5%. This
+     reflects his dominant season so far (9 wins and 11 podiums in 11 races) and Red BullΓÇÖs perfect
+     reliability record in the lastΓÇ»20ΓÇ»entries.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 1]
+  -- qwen/qwen3.8-27b
+     The model estimates a 73.5% probability of a podium finish for Max Verstappen at the Belgian
+     Grand Prix, which is well above the 24.1% threshold required to predict a podium. The primary
+     factors pushing this probability up are his grid position and recent form, with the grid slot
+     contributing about +12.2 points and his perfect podium rate in the last five races adding about
+     +8.5 points. His qualifying performance also counts in his favor, contributing about +11.4
+     points, while the five grid slots lost after qualifying adds another about +6.9 points to the
+     estimate. These positive inputs total +60.9 points, significantly outweighing the minor
+     negative factors, such as his average finish of zero (indicating he won all recent races),
+     which weighs against him by about -1.4 points. Overall, the model relies heavily on his
+     dominant championship position and strong recent results to arrive at this high prediction.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     The model estimates that Max Verstappen has a 73.5ΓÇ»% chance of finishing on the podium at the
+     2023 Belgian Grand Prix.   The prediction is driven mainly by a strong qualifying performance
+     and recent form: ΓÇ£Grid slot = 6: +12.2 pointsΓÇ¥, ΓÇ£Qualifying position = 1: +11.4 pointsΓÇ¥,
+     ΓÇ£Driver's podium rate, last 5 races = 1.000: +8.5 pointsΓÇ¥, and ΓÇ£Grid slots lost after
+     qualifying = 5: +6.9 pointsΓÇ¥, which together add about +60.9 points.   A few factors pull the
+     probability down slightly: ΓÇ£Driver's average finish, last 5 races = 0.000: -1.4 pointsΓÇ¥, ΓÇ£Gap
+     to fastest Q1 lap = 0.18% slower than the fastest Q1 lap: -1.0 pointsΓÇ¥, and ΓÇ£Team's mechanical
+     failure rate, last 10 races = 0.000: -0.6 pointsΓÇ¥, for a total of ΓÇô3.0 points.   Adding these
+     to the base probability of 15.5ΓÇ»% gives the final 73.5ΓÇ»% estimate.   The modelΓÇÖs global
+     importance shows that grid position and qualifying rank are the biggest influences, while
+     recent podiums and team performance also play key roles.   PreΓÇærace facts confirm VerstappenΓÇÖs
+     strong track record at Spa, with 2 wins and 4 podiums in 8 starts, and a seasonΓÇælong record of
+     9 wins and 11 podiums out of 11 races.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the upcoming 2023 Belgian Grand Prix, our prediction model suggests a high probability of
+     Max Verstappen, driving for the Red Bull team, securing a podium finish. The model's analysis
+     indicates that Max Verstappen's strong performance at the Circuit de Spa-Francorchamps, with 2
+     wins, 4 podiums, and a best finish of 1, combined with his 9 wins, 11 podiums, and 267 points
+     so far this season, contribute to a 73.5% probability of Max Verstappen finishing on the
+     podium.  The team's strong performance in the last 20 races, with 15 podiums and 0 mechanical
+     retirements, also contributes positively to Max Verstappen's podium prediction.  The model
+     considers the driver's age (25.8 years old) and experience, but these factors have a relatively
+     low impact on the prediction.  The model's inputs and calculations indicate that Max Verstappen
+     has a high probability of finishing on the podium in the 2023 Belgian Grand Prix, with the
+     team's strong performance and Max's consistent results at the Spa-Francorchamps circuit.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[predict_podium] Explain the prediction for Lando Norris (McLaren), 2024 Miami Grand Prix
+  -- openai/gpt-oss-120b
+     Lando NorrisΓÇÖs modelΓÇæbased podium chance for the 2024 Miami Grand Prix comes out at **30.6ΓÇ»%**,
+     which is above the decision threshold of 24.1ΓÇ»% so the model flags him as a ΓÇ£PODIUMΓÇ¥ candidate.
+     The model counts a **grid slot of 5** in his favour (**+7.2 points**) and his **qualifying
+     position of 5** (**+3.6 points**) as the biggest lifts, while the teamΓÇÖs solid recent form adds
+     **+2.4 points** for the average finish over the last five races and his own recent podium rate
+     adds **+1.3 points**. It weighs against him a small shortfall in Q1 speed (**ΓÇæ0.8 points**), a
+     modest average finish over the last five races (**ΓÇæ0.5 points**), a modest mechanicalΓÇæfailure
+     risk for McLaren (**ΓÇæ0.2 points**) and the fact that the team has not won a race yet this
+     season (**ΓÇæ0.2 points**). All the positive pushes together total **+17.1 points**, the
+     negatives total **ΓÇæ2.0 points**, and when added to the baseline average driver probability of
+     15.5ΓÇ»% they give the final 30.6ΓÇ»% estimate.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     The model estimates a 30.6% probability of a podium for Lando Norris, which is well above the
+     24.1% threshold required to predict a podium finish. The primary factor pushing this
+     probability up is his 5th grid slot, which the model counts in his favour for about +7.2
+     points, alongside his 5th qualifying position adding about +3.6 points. Recent form also helps,
+     with the team's average finish over the last five races contributing about +2.4 points and
+     Norris's own podium rate adding about +1.3 points. On the downside, the model weighs against
+     him slightly due to his 0.26% gap to the fastest Q1 lap (-0.8 points), his average finish in
+     the last five races (-0.5 points), and the team's mechanical failure rate (-0.2 points).
+     Overall, the positive inputs total +17.1 points while the negative inputs total -2.0 points,
+     lifting the baseline 15.5% probability to the final 30.6%.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 1]
+  -- openai/gpt-oss-20b
+     The model estimates that Lando Norris has a 30.6ΓÇ»% chance of finishing on the podium at the
+     2024 Miami Grand Prix, which is above the 24.1ΓÇ»% decision threshold and therefore predicts a
+     podium.   The prediction is helped by a good grid slot and qualifying position, with the model
+     counting ΓÇ£Grid slot = 5: +7.2 pointsΓÇ¥ and ΓÇ£Qualifying position = 5: +3.6 pointsΓÇ¥ in the
+     driverΓÇÖs favour.  A strong recent team performance also contributes, as shown by ΓÇ£Team's
+     average finish, last 5 races = 0.244: +2.4 pointsΓÇ¥ and ΓÇ£Driver's podium rate, last 5 races =
+     0.400: +1.3 pointsΓÇ¥.   Things that pull the probability down include a small time gap in Q1,
+     ΓÇ£Gap to fastest Q1 lap = 0.26% slower than the fastest Q1 lap: -0.8 pointsΓÇ¥, a modest recent
+     finish average, ΓÇ£Driver's average finish, last 5 races = 0.201: -0.5 pointsΓÇ¥, and a slight
+     mechanical failure risk, ΓÇ£Team's mechanical failure rate, last 10 races = 0.050: -0.2 pointsΓÇ¥,
+     plus the fact that the team has not yet won a race this season, ΓÇ£Team's share of this season's
+     races won = 0.000: -0.2 pointsΓÇ¥.   All the positive contributions add up to +17.1 points, while
+     the negative ones total ΓÇô2.0 points, giving the final 30.6ΓÇ»% podium probability from the base
+     15.5ΓÇ»% average.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2024 Miami International Autodrome race, our prediction model suggests a 30.6% chance of
+     a podium finish for Lando Norris, driving for McLaren.  The model's inputs indicate that Lando
+     Norris's grid position (rank 5) and his recent form (best finish of 17, 2 wins, 2 podiums, 55
+     points) are important factors. The team's performance (18 classified finishes, 4 podiums) also
+     plays a role, but to a lesser extent.  The model's knowledge graph shows Lando Norris has raced
+     at Miami International Autodrome twice before, with 0 wins, 0 podiums, and a best finish of 17.
+     The team has 20 races considered, with 18 classified finishes and 1 mechanical retirement.  The
+     model's prediction is based on these factors, and it suggests that Lando Norris has a higher
+     chance of finishing on the podium compared to the average driver, given his strong grid
+     position, recent form, and McLaren's performance history.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[predict_podium] Explain the prediction for Fernando Alonso (Aston Martin), 2024 Miami Grand Prix
+  -- openai/gpt-oss-120b
+     The model estimates FernandoΓÇ»AlonsoΓÇÖs chance of reaching the podium at the 2024 Miami Grand
+     Prix at just aboutΓÇ»1ΓÇ»percent, well below the typical 15.5ΓÇ»% baseline for an average driver. The
+     only factor that nudged the odds up was his long experience ΓÇô ΓÇ£Previous Grand Prix starts =
+     385: +1.6 pointsΓÇ¥. Several things weighed against him: starting from ΓÇ£Grid slot = 15: -8.0
+     pointsΓÇ¥, qualifying in ΓÇ£positionΓÇ»15: -3.3 pointsΓÇ¥, a ΓÇ£DriverΓÇÖs podium rate, lastΓÇ»5ΓÇ»races =
+     0.000: -1.2 pointsΓÇ¥, and the teamΓÇÖs ΓÇ£average finish, lastΓÇ»5ΓÇ»races = 0.461: -0.8 pointsΓÇ¥.
+     Altogether the upward push was ΓÇ£+1.6 pointsΓÇ¥ while the downward push summed to ΓÇ£-16.1 pointsΓÇ¥,
+     pulling the probability down to the final 1ΓÇ»% figure. In short, the model counts his high grid
+     and qualifying numbers and recent lack of podiums against him, leaving a very slim statistical
+     chance of a podium finish.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     The model estimates a very low 1.0% probability of a podium for Fernando Alonso at the Miami
+     Grand Prix, well below the 24.1% threshold required for a positive prediction. The primary
+     factor weighing against him is his 15th grid slot, which the model counts as a significant
+     disadvantage of about -8.0 points, with his qualifying position adding another -3.3 points to
+     the downside. Recent form also weighs against the driver and team, with his zero podiums in the
+     last five races contributing -1.2 points and the team's average finish adding -0.8 points. The
+     only input pushing the probability in his favor is his extensive experience of 385 previous
+     Grand Prix starts, which adds about +1.6 points. Overall, the negative factors totaling -16.1
+     points far outweigh the positive +1.6 points, dragging the estimate down from the 15.5%
+     baseline.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     The model estimates that Fernando Alonso has about a 1.0ΓÇ»% chance of finishing on the podium at
+     the 2024 Miami Grand Prix.   The prediction is driven mainly by his experience ΓÇô the model
+     counts his 385 previous Grand Prix starts as a boost of ΓÇ£about +1.6 pointsΓÇ¥.   On the other
+     hand, several factors pull the probability down: his grid slot of 15 gives ΓÇ£about ΓÇô8.0 pointsΓÇ¥,
+     his qualifying position of 15 gives ΓÇ£about ΓÇô3.3 pointsΓÇ¥, his lack of podiums in the last five
+     races gives ΓÇ£about ΓÇô1.2 pointsΓÇ¥, and his teamΓÇÖs recent average finish of 0.461 gives ΓÇ£about
+     ΓÇô0.8 pointsΓÇ¥.   All the downward contributions together amount to ΓÇ£-16.1 pointsΓÇ¥, while the
+     upward contribution is ΓÇ£+1.6 pointsΓÇ¥, bringing the overall estimate from the baseline 15.5ΓÇ»%
+     down to the final 1.0ΓÇ»%.   These numbers show that the model relies heavily on grid position,
+     qualifying performance, and recent team form, with experience providing only a modest lift.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2024 Miami Grand Prix, our prediction model suggests that Fernando Alonso, driving for
+     Aston Martin, has a 1.0% chance of finishing on the podium based on the inputs provided.  The
+     model's findings indicate that Fernando Alonso has a strong background at the Miami
+     International Autodrome, with one podium finish in 2023 and a best finish of 3 in 2023.
+     However, Fernando Alonso has not won a race this season and has only scored 31 points so far.
+     Aston Martin has had 16 classified finishes in the last 20 races, with no mechanical
+     retirements.  The model's inputs suggest that Fernando Alonso's performance in the last 20
+     races (16 classified finishes) and Aston Martin's performance in the last 20 races (16
+     classified finishes) are important factors in the prediction.  The model's inputs also show
+     that Fernando Alonso's performance in the last 5 races (0 wins, 0 podiums, 0 points) and Aston
+     Martin's performance in the last 5 races (0 wins, 0 podiums, 31 points) are not as strong as
+     his background at the circuit.  The model's inputs suggest that Fernando Alonso's performance
+     at the Miami International Autodrome is a significant factor in the prediction, while his
+     recent performance and Aston Martin's recent performance are less important.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+====================================================================================================
+[predict_podium] Explain the prediction for Nico H├╝lkenberg (Haas F1 Team), 2023 Belgian Grand Prix
+  -- openai/gpt-oss-120b
+     Nico H├╝lkenbergΓÇÖs model estimate for the Belgian Grand Prix is a **0.1ΓÇ»% chance of reaching the
+     podium**, far below the average 15.5ΓÇ»% baseline for a typical driver, so the model classifies
+     his result as ΓÇ£no podiumΓÇ¥. The model counts a few things in his favour ΓÇô being about **+0.4
+     points** slower than the fastest Q1 lap, his **average finish of 0.758** over the last five
+     races, and his **195 career starts**, each adding **about +0.4 points**. It also weighs heavily
+     against him: starting **grid slotΓÇ»20** drags the odds down by **about -7.5 points**, qualifying
+     **20th** adds **about -3.6 points**, the teamΓÇÖs **average finish of 0.821** in the last five
+     races cuts **about -1.8 points**, and a **podium rate of 0ΓÇ»%** in the last five races removes
+     **about -0.9 points**. All the positive pushes together total **+1.2 points**, while all the
+     negative pushes together total **-16.6 points**, which brings the probability down from the
+     15.5ΓÇ»% baseline to the predicted **0.1ΓÇ»%**. In short, the model sees his poor grid position and
+     recent team form as the main reasons the podium odds are extremely low.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- qwen/qwen3.8-27b
+     The model estimates Nico H├╝lkenberg has a 0.1% chance of reaching the podium at the Belgian
+     Grand Prix, which is well below the 24.1% threshold required for a positive prediction. The
+     primary factor weighing against him is his grid slot of 20, which the model counts as a
+     significant disadvantage of about -7.5 points. This is reinforced by his qualifying position of
+     20, which adds another -3.6 points against his chances, reflecting the general finding that
+     grid placement is the most important input for this model. While his recent average finish of
+     0.758 and his 195 previous starts provide small boosts of about +0.4 points each, these are far
+     outweighed by the negative impacts of his grid position and the team's recent average finish of
+     0.821, which weighs -1.8 points against him. Overall, the inputs pushing the probability up
+     total +1.2 points, while those pushing it down total -16.6 points, resulting in the very low
+     final estimate.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- openai/gpt-oss-20b
+     The model estimates that Nico H├╝lkenberg has only a 0.1ΓÇ»% chance of finishing on the podium at
+     the Belgian Grand Prix, well below the 24.1ΓÇ»% decision threshold, so it predicts ΓÇ£NO PODIUM.ΓÇ¥
+     The prediction is pulled down mainly by his starting position: ΓÇ£Grid slot = 20ΓÇ¥ gives a
+     contribution of ΓÇ£-7.5 pointsΓÇ¥ and ΓÇ£Qualifying position = 20ΓÇ¥ gives ΓÇ£-3.6 points.ΓÇ¥  The teamΓÇÖs
+     recent performance also hurts the odds, with ΓÇ£Team's average finish, last 5 races = 0.821ΓÇ¥
+     contributing ΓÇ£-1.8 points,ΓÇ¥ and the fact that he has never finished on the podium in the last
+     five races (ΓÇ£Driver's podium rate, last 5 races = 0.000ΓÇ¥) adds ΓÇ£-0.9 points.ΓÇ¥   On the upside,
+     the model counts a few small positives: ΓÇ£Gap to fastest Q1 lap = 4.11% slower than the fastest
+     Q1 lapΓÇ¥ gives ΓÇ£+0.4 points,ΓÇ¥ ΓÇ£Driver's average finish, last 5 races = 0.758ΓÇ¥ gives ΓÇ£+0.4
+     points,ΓÇ¥ and his experience of ΓÇ£Previous Grand Prix starts = 195ΓÇ¥ gives another ΓÇ£+0.4 points.ΓÇ¥
+     All the positive contributions together add ΓÇ£+1.2 points,ΓÇ¥ while the negatives total ΓÇ£-16.6
+     points,ΓÇ¥ bringing the overall probability from the baseline of 15.5ΓÇ»% down to 0.1ΓÇ»%.   These
+     numbers show that the model relies heavily on grid position, recent team form, and the driverΓÇÖs
+     lack of recent podiums, while only modestly weighing his experience and small gaps in
+     qualifying.
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+  -- allam-2-7b
+     In the 2023 Belgian Grand Prix, our prediction model suggests that Nico H├╝lkenberg has a very
+     low podium probability of 0.1%, or 1 in 1000. The model considers several factors to make this
+     prediction:  1. Grid slot: The model gives grid slot a significant weight of 37.5% in the
+     prediction. In this case, the grid slot for Nico is 20th, which is not favorable for a podium
+     finish. 2. Qualifying position: The model also considers qualifying position, which is 20.4% of
+     the prediction. Nico's qualifying position is 20th, which is not a strong position for podiums.
+     3. Track history: The model takes into account the driver's track history, which is 19.9% of
+     the prediction. Nico has never won, podiumed, or finished on the podium at the Circuit de Spa-
+     Francorchamps, with a best finish of 4th from 2019. This track has not been kind to Nico in the
+     past. 4. Driver's performance this season: The model considers the driver's performance in the
+     current season, which is 16.1% of the prediction. Nico has 0 wins, 0 podiums, and 0 points in
+     the current season. 5. Team performance: The model weighs the team's performance, which is
+     16.1% of the prediction. Haas F1 Team has 0 wins, 0 podiums, and 0 points in the current
+     season. 6. Track-specific factors: The model includes track-specific factors, which is 5.0% of
+     the prediction. The model considers the track's history and the driver's performance at this
+     track, but
+     fluency rater 1: ___   fluency rater 2: ___   causal (0/1): ___   [auto causal flag: 0]
+
+Saved C:\Users\hamza\OneDrive\Pictures\Milestone3_full\Milestone 3\eval\results\qualitative_sheet.csv: fill the rater columns, then run  python -m eval.qualitative_sheet --score C:\Users\hamza\OneDrive\Pictures\Milestone3_full\Milestone 3\eval\results\qualitative_sheet.csv

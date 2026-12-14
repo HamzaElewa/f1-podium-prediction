@@ -1,0 +1,19 @@
+feature,group,mean_abs_shap,direction,rank,share_of_total_pct
+grid_pos,grid,0.08487633157869306,higher value -> lower podium probability,1,37.0
+quali_position,qualifying,0.03793583154474197,higher value -> lower podium probability,2,16.6
+con_avg_finish_last5,form,0.019673826250198662,higher value -> lower podium probability,3,8.6
+drv_podium_rate_last5,form,0.017905809029149723,higher value -> higher podium probability,4,7.8
+con_pts_share_before,standings,0.0124090077814295,higher value -> higher podium probability,5,5.4
+drv_pts_share_before,standings,0.010308464258814291,higher value -> higher podium probability,6,4.5
+con_rank_before,standings,0.009422946642797709,higher value -> lower podium probability,7,4.1
+experience,context,0.009072064456607158,higher value -> higher podium probability,8,4.0
+grid_penalty,qualifying,0.004917086635289712,higher value -> higher podium probability,9,2.1
+driver_age,context,0.0042554263879245905,higher value -> lower podium probability,10,1.9
+drv_avg_finish_last5,form,0.0040753205115179455,higher value -> higher podium probability,11,1.8
+quali_gap_pct,qualifying,0.003818092410720726,higher value -> higher podium probability,12,1.7
+drv_rank_before,standings,0.003510799876226526,higher value -> lower podium probability,13,1.5
+con_mech_rate_last10,form,0.002032315053625385,higher value -> higher podium probability,14,0.9
+con_win_share_before,standings,0.0019742452737233555,higher value -> higher podium probability,15,0.9
+con_podium_rate_last5,form,0.0019163424192507397,higher value -> higher podium probability,16,0.8
+grid_pct,grid,0.0010435792079020638,higher value -> lower podium probability,17,0.5
+drv_win_share_before,standings,6.987437296527988e-05,higher value -> higher podium probability,18,0.0

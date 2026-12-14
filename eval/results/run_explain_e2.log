@@ -1,0 +1,22 @@
+python.exe : Background dataset has 6825 samples but max_samples=100. Subsampling to 100 samples for SHAP value computation. To use all samples, set 
+max_samples=6825 when initializing the masker.
+At C:\Users\hamza\OneDrive\Pictures\Milestone3_full\Milestone 3\run_all_evals.ps1:25 char:5
++     & python -X utf8 @($s.args) *> $logPath
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Background data...ing the masker.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Max Verstappen (Red Bull), 2023 Belgian Grand Prix: p=0.735 -> PODIUM (actual 1)
+Lando Norris (McLaren), 2024 Miami Grand Prix: p=0.306 -> PODIUM (actual 1)
+Carlos Sainz (Ferrari), 2024 Miami Grand Prix: p=0.588 -> PODIUM (actual 5)
+George Russell (Mercedes), 2024 British Grand Prix: p=0.607 -> PODIUM (actual R)
+Fernando Alonso (Aston Martin), 2024 Miami Grand Prix: p=0.010 -> no podium (actual 9)
+Nico H├╝lkenberg (Haas F1 Team), 2023 Belgian Grand Prix: p=0.001 -> no podium (actual 18)
+
+Explanation fidelity (prompt e2):
+                     cases  numbers_faithful  top3_coverage  probability_ok  causal_rate  mean_latency_s  mean_input_tokens  mean_output_tokens
+model                                                                                                                                          
+allam-2-7b               6             0.667          0.611             1.0        0.000           6.287           1521.333             330.500
+openai/gpt-oss-120b      6             1.000          1.000             1.0        0.333           1.031           1402.000             310.667
+openai/gpt-oss-20b       6             1.000          1.000             1.0        0.000           0.686           1402.000             324.667
+qwen/qwen3.8-27b         6             1.000          0.889             1.0        0.167           1.098           1437.500             197.333

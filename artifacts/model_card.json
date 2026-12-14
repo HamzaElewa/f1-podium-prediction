@@ -1,0 +1,54 @@
+{
+  "model": "1. logistic regression (baseline)",
+  "decision_D24": "recommended Milestone 1 model",
+  "threshold_D22": 0.2410397620695818,
+  "validation": {
+    "ROC-AUC": 0.9324,
+    "PR-AUC": 0.7226,
+    "F1": 0.6985,
+    "precision": 0.6129,
+    "recall": 0.812,
+    "Brier": 0.0674
+  },
+  "test": {
+    "ROC-AUC": 0.9374,
+    "PR-AUC": 0.7219,
+    "F1": 0.6729,
+    "precision": 0.5457,
+    "recall": 0.8775,
+    "Brier": 0.0684
+  },
+  "verstappen_spa_2023_probability": 0.735,
+  "features": [
+    "grid_pos",
+    "grid_pct",
+    "quali_position",
+    "quali_gap_pct",
+    "grid_penalty",
+    "drv_pts_share_before",
+    "drv_rank_before",
+    "drv_win_share_before",
+    "con_pts_share_before",
+    "con_rank_before",
+    "con_win_share_before",
+    "drv_podium_rate_last5",
+    "drv_avg_finish_last5",
+    "con_podium_rate_last5",
+    "con_avg_finish_last5",
+    "con_mech_rate_last10",
+    "driver_age",
+    "experience"
+  ],
+  "global_shap_group_share_pct": {
+    "context": 5.8,
+    "form": 19.9,
+    "grid": 37.5,
+    "qualifying": 20.4,
+    "standings": 16.4
+  },
+  "train_seasons": "1950-2019",
+  "validation_seasons": "2020-2021",
+  "test_seasons": "2022-2024",
+  "sklearn": "1.9.1",
+  "shap": "0.54.1"
+}

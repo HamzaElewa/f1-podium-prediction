@@ -1,0 +1,32 @@
+67 test questions, 13 intents, min 5 per intent
+
+           accuracy  macro_f1  no_decision  accuracy_when_decided  oos_recall  false_refusals
+rules         0.836     0.876          7.0                  0.933       0.857             0.0
+embedding     0.761     0.814         10.0                  0.895       0.429             0.0
+hybrid        0.896     0.908          2.0                  0.923       0.857             0.0
+
+Per-intent accuracy:
+                         rules  embedding  hybrid
+circuit_info             1.000      0.800   1.000
+constructor_performance  1.000      1.000   1.000
+driver_performance       1.000      0.800   1.000
+driver_profile           0.800      0.800   0.800
+grid_gains               0.600      0.800   0.800
+head_to_head             1.000      0.400   1.000
+out_of_scope             0.857      0.429   0.857
+pit_stops                0.800      1.000   1.000
+predict_podium           0.600      1.000   0.600
+qualifying               1.000      0.600   1.000
+race_result              0.600      0.800   0.800
+season_standings         1.000      0.600   1.000
+team_changes             0.600      1.000   0.800
+
+Errors of the deployed hybrid:
+ id                                                                                        question         intent              rules      embedding             hybrid
+i16                    Which driver took the chequered flag first at the 2010 Abu Dhabi Grand Prix?    race_result      (no decision)  (no decision)      (no decision)
+i31                        Who climbed through the field the most at the 2021 Hungarian Grand Prix?     grid_gains      (no decision)  (no decision)      (no decision)
+i49                                                      Which outfits did Kimi Raikkonen race for?   team_changes driver_performance   team_changes driver_performance
+i54                                                          Which race was Max Verstappen's first? driver_profile driver_performance   team_changes driver_performance
+i56                            Will Hamilton get a top-three finish at the 2024 British Grand Prix? predict_podium        race_result predict_podium        race_result
+i58 How likely is Russell to reach the podium at the 2024 Austrian Grand Prix from 4th on the grid? predict_podium        race_result predict_podium        race_result
+i61                                                         What's the best pizza place near Monza?   out_of_scope      (no decision)   circuit_info       circuit_info

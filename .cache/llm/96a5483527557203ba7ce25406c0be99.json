@@ -1,0 +1,1 @@
+{"text": "Michael Schumacher won 91 races.  \nThe knowledge graph counts Grand Prix results only, with sprint\u2011race points excluded and no dropped\u2011score rules applied.", "latency_s": 0.355, "input_tokens": 690, "output_tokens": 61, "model": "openai/gpt-oss-20b"}

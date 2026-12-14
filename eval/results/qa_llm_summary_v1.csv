@@ -1,0 +1,9 @@
+model,shots,n,api_ok,correctness,faithfulness,mean_latency_s,mean_input_tokens,mean_output_tokens,oos_refusal
+allam-2-7b,few,27,1.0,0.593,0.741,16.707,1844.519,89.296,1.0
+allam-2-7b,zero,27,1.0,0.963,0.889,4.756,706.519,114.963,1.0
+openai/gpt-oss-120b,few,27,1.0,1.0,1.0,0.509,1537.593,93.037,1.0
+openai/gpt-oss-120b,zero,27,1.0,1.0,1.0,0.424,643.593,96.481,1.0
+openai/gpt-oss-20b,few,27,1.0,0.963,1.0,0.345,1537.593,92.63,1.0
+openai/gpt-oss-20b,zero,27,1.0,1.0,0.963,0.295,643.593,95.926,1.0
+qwen/qwen3.8-27b,few,27,1.0,1.0,1.0,0.426,1637.296,66.074,1.0
+qwen/qwen3.8-27b,zero,27,1.0,1.0,1.0,0.572,637.296,61.963,1.0

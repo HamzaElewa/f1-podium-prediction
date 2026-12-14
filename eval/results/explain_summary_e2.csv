@@ -1,0 +1,5 @@
+model,cases,numbers_faithful,top3_coverage,probability_ok,causal_rate,mean_latency_s,mean_input_tokens,mean_output_tokens
+allam-2-7b,6,0.667,0.611,1.0,0.0,6.287,1521.333,330.5
+openai/gpt-oss-120b,6,1.0,1.0,1.0,0.333,1.031,1402.0,310.667
+openai/gpt-oss-20b,6,1.0,1.0,1.0,0.0,0.686,1402.0,324.667
+qwen/qwen3.8-27b,6,1.0,0.889,1.0,0.167,1.098,1437.5,197.333

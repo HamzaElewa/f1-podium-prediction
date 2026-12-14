@@ -1,0 +1,49 @@
+q01 done
+q02 done
+q03 done
+q04 done
+q05 done
+q06 done
+q08 done
+q09 done
+q12 done
+q16 done
+q17 done
+q18 done
+q19 done
+q20 done
+q21 done
+q22 done
+q23 done
+q24 done
+q25 done
+q26 done
+q27 done
+q28 done
+q30 done
+q32 done
+q33 done
+q34 done
+q36 done
+
+36 QA items (27 answer, 3 clarify, 2 refuse, 3 no data, 1 predict); 9 are multi-turn.
+  type_ok       1.000  (36/36)
+  intent_ok     1.000  (36/36)
+  entities_ok   1.000  (27/27)
+  template_ok   1.000  (27/27)
+  retrieval_ok  1.000  (27/27)
+  End-to-end (no stage failed): 36/36
+  OOS refusal rate 1.0 | false refusals 0
+  Errors by first failing stage: {}
+
+LLM comparison (prompt v2):
+                            n  api_ok  correctness  faithfulness  mean_latency_s  mean_input_tokens  mean_output_tokens  oos_refusal
+model               shots                                                                                                           
+allam-2-7b          few    27     1.0        0.630         0.778          18.768           1991.519              77.593          1.0
+                    zero   27     1.0        0.778         0.889           6.424            853.519              69.074          1.0
+openai/gpt-oss-120b few    27     1.0        1.000         1.000           0.428           1669.593              95.593          1.0
+                    zero   27     1.0        1.000         1.000           0.416            775.593             101.741          1.0
+openai/gpt-oss-20b  few    27     1.0        1.000         1.000           0.367           1669.593              95.889          1.0
+                    zero   27     1.0        0.963         1.000           0.325            775.593              95.259          1.0
+qwen/qwen3.8-27b    few    27     1.0        0.963         1.000           0.405           1775.296              63.519          1.0
+                    zero   27     1.0        0.963         1.000           0.317            775.296              51.259          1.0
